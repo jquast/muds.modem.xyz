@@ -1,0 +1,306 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telnet MUDs Census: Supporting TLS (2026.04.10)</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/dos-theme.css?v=05192265" />
+      <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/v/dt/dt-2.3.5/datatables.min.css" />
+
+  
+    <link rel="canonical" href="https://muds.modem.xyz/tls.html" />
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=8337cb8a"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="_static/custom_table_sort.js?v=c75ee9c8"></script>
+      <script src="https://cdn.datatables.net/v/dt/dt-2.3.5/datatables.min.js"></script>
+      <script src="_static/activate_datatables.js?v=55fd1ba0"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Server Locations" href="locations.html" />
+    <link rel="prev" title="Protocols" href="protocols.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search"  style="background: #1a1a2e" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            Telnet MUDs Census
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="introduction.html">Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="statistics.html">Statistics</a></li>
+<li class="toctree-l1"><a class="reference internal" href="banner_gallery.html">Banner Gallery</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="mud_indices.html">MUD Indices</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="server_list.html">Server List</a></li>
+<li class="toctree-l2"><a class="reference internal" href="codebases.html">Codebases</a></li>
+<li class="toctree-l2"><a class="reference internal" href="protocols.html">Protocols</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">Supporting TLS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="locations.html">Server Locations</a></li>
+<li class="toctree-l2"><a class="reference internal" href="encodings.html">Encodings</a></li>
+<li class="toctree-l2"><a class="reference internal" href="fingerprints.html">Fingerprints</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #1a1a2e" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Telnet MUDs Census</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="mud_indices.html">MUD Indices</a></li>
+      <li class="breadcrumb-item active">Supporting TLS</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/tls.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="supporting-tls">
+<h1>Supporting TLS<a class="headerlink" href="#supporting-tls" title="Link to this heading"></a></h1>
+<p>Servers grouped by their TLS certificate validation status.
+TLS support is determined by connecting to each server and
+attempting a TLS handshake, either directly on a dedicated
+TLS port or via STARTTLS negotiation on the primary port.</p>
+<figure class="align-center" id="id1">
+<a class="reference internal image-reference" href="_images/tls_support.png"><img alt="Pie chart showing servers with TLS support vs without." src="_images/tls_support.png" style="width: 800px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">TLS-enabled servers vs servers without TLS.</span><a class="headerlink" href="#id1" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<figure class="align-center" id="id2">
+<a class="reference internal image-reference" href="_images/tls_certs.png"><img alt="Pie chart showing TLS certificate validation results." src="_images/tls_certs.png" style="width: 800px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">Certificate validation results for TLS-enabled servers.</span><a class="headerlink" href="#id2" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<figure class="align-center" id="id3">
+<a class="reference internal image-reference" href="_images/tls_by_codebase.png"><img alt="Stacked bar chart showing TLS support by codebase family." src="_images/tls_by_codebase.png" style="width: 800px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">TLS support breakdown by codebase family.</span><a class="headerlink" href="#id3" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Status</p></th>
+<th class="head"><p>Servers</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="#unreachable">Unreachable</a></p></td>
+<td><p>47</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#mssp-reported-but-not-tls">MSSP Reported but Not TLS</a></p></td>
+<td><p>20</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#verified">Verified</a></p></td>
+<td><p>16</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#expired">Expired</a></p></td>
+<td><p>5</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#unverified">Unverified</a></p></td>
+<td><p>4</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#self-signed">Self-Signed</a></p></td>
+<td><p>2</p></td>
+</tr>
+</tbody>
+</table>
+<section id="unreachable">
+<h2>Unreachable<a class="headerlink" href="#unreachable" title="Link to this heading"></a></h2>
+<p>These servers advertise a TLS port but could not be reached on that port at the time of the scan.</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="mud_detail/mud_accursed-lands_com_8000.html"><span class="doc">Accursed-Lands</span></a> <button class="copy-btn" data-host="mud.accursed-lands.com" data-port="8000" title="Copy host and port" aria-label="Copy mud.accursed-lands.com port 8000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/cheeseworld_wtf_3000.html"><span class="doc">Cheeseworld</span></a> <button class="copy-btn" data-host="cheeseworld.wtf" data-port="3000" title="Copy host and port" aria-label="Copy cheeseworld.wtf port 3000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/jointhesaga_com_1790.html"><span class="doc">Cypress Knee MUSH</span></a> <button class="copy-btn" data-host="jointhesaga.com" data-port="1790" title="Copy host and port" aria-label="Copy jointhesaga.com port 1790 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/73_185_130_92_4000.html"><span class="doc">Fertile Ashes</span></a> <button class="copy-btn" data-host="73.185.130.92" data-port="4000" title="Copy host and port" aria-label="Copy 73.185.130.92 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/rabioli_ca_4201.html"><span class="doc">JustAnotherMUSH</span></a> <button class="copy-btn" data-host="rabioli.ca" data-port="4201" title="Copy host and port" aria-label="Copy rabioli.ca port 4201 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/mush_pennmush_org_4201.html"><span class="doc">M*U*S*H</span></a> <button class="copy-btn" data-host="mush.pennmush.org" data-port="4201" title="Copy host and port" aria-label="Copy mush.pennmush.org port 4201 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/madrom_net_1536.html"><span class="doc">MadROM</span></a> <button class="copy-btn" data-host="madrom.net" data-port="1536" title="Copy host and port" aria-label="Copy madrom.net port 1536 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/midnightsun2_org_3000.html"><span class="doc">MidnightSun</span></a> <button class="copy-btn" data-host="midnightsun2.org" data-port="3000" title="Copy host and port" aria-label="Copy midnightsun2.org port 3000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/191_252_194_206_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="191.252.194.206" data-port="4000" title="Copy host and port" aria-label="Copy 191.252.194.206 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/185_25_151_230_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="185.25.151.230" data-port="4000" title="Copy host and port" aria-label="Copy 185.25.151.230 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/23_95_67_109_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="23.95.67.109" data-port="4000" title="Copy host and port" aria-label="Copy 23.95.67.109 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_212_227_230_119.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="212.227.230.119" data-port="4000" title="Copy host and port" aria-label="Copy 212.227.230.119 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/44_204_35_120_4400.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="44.204.35.120" data-port="4400" title="Copy host and port" aria-label="Copy 44.204.35.120 port 4400 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/130_61_212_175_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="130.61.212.175" data-port="4000" title="Copy host and port" aria-label="Copy 130.61.212.175 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/mnm_glassdragon_xyz_4444.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="mnm.glassdragon.xyz" data-port="4444" title="Copy host and port" aria-label="Copy mnm.glassdragon.xyz port 4444 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/summerlands_undo_it_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="summerlands.undo.it" data-port="4000" title="Copy host and port" aria-label="Copy summerlands.undo.it port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/52_90_102_82_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="52.90.102.82" data-port="4000" title="Copy host and port" aria-label="Copy 52.90.102.82 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/35_85_221_31_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="35.85.221.31" data-port="4000" title="Copy host and port" aria-label="Copy 35.85.221.31 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/4_222_184_103_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="4.222.184.103" data-port="4000" title="Copy host and port" aria-label="Copy 4.222.184.103 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/107_172_21_36_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="107.172.21.36" data-port="4000" title="Copy host and port" aria-label="Copy 107.172.21.36 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/floodmoo_com_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="floodmoo.com" data-port="4000" title="Copy host and port" aria-label="Copy floodmoo.com port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/162_250_189_123_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="162.250.189.123" data-port="4000" title="Copy host and port" aria-label="Copy 162.250.189.123 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/95_179_176_16_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="95.179.176.16" data-port="4000" title="Copy host and port" aria-label="Copy 95.179.176.16 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/songofavaria_com_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="songofavaria.com" data-port="4000" title="Copy host and port" aria-label="Copy songofavaria.com port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/155_138_231_112_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="155.138.231.112" data-port="4000" title="Copy host and port" aria-label="Copy 155.138.231.112 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/mud_emeraldvalley_net_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="mud.emeraldvalley.net" data-port="4000" title="Copy host and port" aria-label="Copy mud.emeraldvalley.net port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/empiremush_org_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="empiremush.org" data-port="4000" title="Copy host and port" aria-label="Copy empiremush.org port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/158_69_222_152_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="158.69.222.152" data-port="4000" title="Copy host and port" aria-label="Copy 158.69.222.152 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/trekmud_com_1701.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="trekmud.com" data-port="1701" title="Copy host and port" aria-label="Copy trekmud.com port 1701 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/35_88_139_46_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="35.88.139.46" data-port="4000" title="Copy host and port" aria-label="Copy 35.88.139.46 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/45_90_220_35_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="45.90.220.35" data-port="4000" title="Copy host and port" aria-label="Copy 45.90.220.35 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/71_94_107_83_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="71.94.107.83" data-port="4000" title="Copy host and port" aria-label="Copy 71.94.107.83 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/173_75_131_40_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="173.75.131.40" data-port="4000" title="Copy host and port" aria-label="Copy 173.75.131.40 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/mystavaria_com_4000.html"><span class="doc">Mystavaria</span></a> <button class="copy-btn" data-host="mystavaria.com" data-port="4000" title="Copy host and port" aria-label="Copy mystavaria.com port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/paxrepublica_net_9999.html"><span class="doc">Pax Republica: A Star Wars MUSH</span></a> <button class="copy-btn" data-host="paxrepublica.net" data-port="9999" title="Copy host and port" aria-label="Copy paxrepublica.net port 9999 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_45_79_146_119.html"><span class="doc">Penultimate Destination</span></a> <button class="copy-btn" data-host="penultimatemush.com" data-port="9501" title="Copy host and port" aria-label="Copy penultimatemush.com port 9501 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_216_167_189_31.html"><span class="doc">Rusted Promises</span></a> <button class="copy-btn" data-host="rustedpromises.com" data-port="9630" title="Copy host and port" aria-label="Copy rustedpromises.com port 9630 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/silentheaven_org_4000.html"><span class="doc">Silent Heaven</span></a> <button class="copy-btn" data-host="silentheaven.org" data-port="4000" title="Copy host and port" aria-label="Copy silentheaven.org port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_172_105_102_228.html"><span class="doc">StickMUD</span></a> <button class="copy-btn" data-host="stickmud.com" data-port="7670" title="Copy host and port" aria-label="Copy stickmud.com port 7670 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_212_132_115_155.html"><span class="doc">Tamedhon</span></a> <button class="copy-btn" data-host="mud.tamedhon.de" data-port="4712" title="Copy host and port" aria-label="Copy mud.tamedhon.de port 4712 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_96_126_108_175.html"><span class="doc">TempusMUD</span></a> <button class="copy-btn" data-host="mud.tempusmud.com" data-port="2023" title="Copy host and port" aria-label="Copy mud.tempusmud.com port 2023 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_104_154_76_197.html"><span class="doc">The Eternal Fantasy</span></a> <button class="copy-btn" data-host="eternalfantasy.org" data-port="3334" title="Copy host and port" aria-label="Copy eternalfantasy.org port 3334 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_167_114_137_18.html"><span class="doc">The Forest’s Edge</span></a> <button class="copy-btn" data-host="mud.theforestsedge.com" data-port="3999" title="Copy host and port" aria-label="Copy mud.theforestsedge.com port 3999 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/tsunami_thebigwave_net_23.html"><span class="doc">Tsunami</span></a> <button class="copy-btn" data-host="tsunami.thebigwave.net" data-port="23" title="Copy host and port" aria-label="Copy tsunami.thebigwave.net port 23 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_78_46_109_136.html"><span class="doc">Warlock</span></a> <button class="copy-btn" data-host="warlock.pl" data-port="2424" title="Copy host and port" aria-label="Copy warlock.pl port 2424 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/yuriba_com_4201.html"><span class="doc">Yuriba MUSH</span></a> <button class="copy-btn" data-host="yuriba.com" data-port="4201" title="Copy host and port" aria-label="Copy yuriba.com port 4201 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/zebedee-mud_org_7000.html"><span class="doc">Zebedee</span></a> <button class="copy-btn" data-host="zebedee-mud.org" data-port="7000" title="Copy host and port" aria-label="Copy zebedee-mud.org port 7000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+</ul>
+</section>
+<section id="mssp-reported-but-not-tls">
+<h2>MSSP Reported but Not TLS<a class="headerlink" href="#mssp-reported-but-not-tls" title="Link to this heading"></a></h2>
+<p>These servers advertise TLS support via MSSP (<code class="docutils literal notranslate"><span class="pre">SSL</span></code> or <code class="docutils literal notranslate"><span class="pre">TLS</span></code> field set to <code class="docutils literal notranslate"><span class="pre">1</span></code>) but failed to negotiate TLS when requested. The MSSP metadata reports TLS capability that could not be confirmed, so these servers are <strong>not</strong> counted as TLS-enabled in the statistics.</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="mud_detail/aelandris_org_4000.html"><span class="doc">Aelandris</span></a> <button class="copy-btn" data-host="aelandris.org" data-port="4000" title="Copy host and port" aria-label="Copy aelandris.org port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_128_76_165_163.html"><span class="doc">AgeOfHeroes</span></a> <button class="copy-btn" data-host="aoh.zitz.dk" data-port="2348" title="Copy host and port" aria-label="Copy aoh.zitz.dk port 2348 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/aldebaran-mud_de_2000.html"><span class="doc">Aldebaran</span></a> <button class="copy-btn" data-host="aldebaran-mud.de" data-port="2000" title="Copy host and port" aria-label="Copy aldebaran-mud.de port 2000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/play_arxmush_org_3000.html"><span class="doc">Arx: After the Reckoning</span></a> <button class="copy-btn" data-host="play.arxmush.org" data-port="3000" title="Copy host and port" aria-label="Copy play.arxmush.org port 3000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_85_10_205_77.html"><span class="doc">avalon.mud.de</span></a> <button class="copy-btn" data-host="avalon.mud.de" data-port="7778" title="Copy host and port" aria-label="Copy avalon.mud.de port 7778 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_64_224_71_222.html"><span class="doc">CRIMSON STAINED LANDS</span></a> <button class="copy-btn" data-host="crimsonstainedlands.net" data-port="4001" title="Copy host and port" aria-label="Copy crimsonstainedlands.net port 4001 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/mud_drastical_net_9099.html"><span class="doc">Drastical</span></a> <button class="copy-btn" data-host="mud.drastical.net" data-port="9099" title="Copy host and port" aria-label="Copy mud.drastical.net port 9099 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/51_15_222_121_4000.html"><span class="doc">Evennia</span></a> <button class="copy-btn" data-host="51.15.222.121" data-port="4000" title="Copy host and port" aria-label="Copy 51.15.222.121 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_78_46_121_106.html"><span class="doc">ff.mud.de</span></a> <button class="copy-btn" data-host="ff.mud.de" data-port="5555" title="Copy host and port" aria-label="Copy ff.mud.de port 5555 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_95_95_134_25.html"><span class="doc">Iberia</span></a> <button class="copy-btn" data-host="iberia.jdai.pt" data-port="5900" title="Copy host and port" aria-label="Copy iberia.jdai.pt port 5900 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_95_95_134_25.html"><span class="doc">Iberia</span></a> <button class="copy-btn" data-host="iberia.jdai.pt" data-port="5899" title="Copy host and port" aria-label="Copy iberia.jdai.pt port 5899 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_144_217_65_168.html"><span class="doc">Miriani</span></a> <button class="copy-btn" data-host="toastsoft.net" data-port="1443" title="Copy host and port" aria-label="Copy toastsoft.net port 1443 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/mume_org_4242.html"><span class="doc">MUME - Multi-Users in Middle-earth</span></a> <button class="copy-btn" data-host="mume.org" data-port="4242" title="Copy host and port" aria-label="Copy mume.org port 4242 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/elaramud_com_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="elaramud.com" data-port="4000" title="Copy host and port" aria-label="Copy elaramud.com port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/23_254_128_113_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="23.254.128.113" data-port="4000" title="Copy host and port" aria-label="Copy 23.254.128.113 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/5_182_18_140_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="5.182.18.140" data-port="4000" title="Copy host and port" aria-label="Copy 5.182.18.140 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/77_169_172_37_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="77.169.172.37" data-port="4000" title="Copy host and port" aria-label="Copy 77.169.172.37 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/3_132_134_107_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="3.132.134.107" data-port="4000" title="Copy host and port" aria-label="Copy 3.132.134.107 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/174_64_125_29_4000.html"><span class="doc">Mygame</span></a> <button class="copy-btn" data-host="174.64.125.29" data-port="4000" title="Copy host and port" aria-label="Copy 174.64.125.29 port 4000 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/worldofpa_in_6969.html"><span class="doc">worldofpa.in</span></a> <button class="copy-btn" data-host="worldofpa.in" data-port="6969" title="Copy host and port" aria-label="Copy worldofpa.in port 6969 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+</ul>
+</section>
+<section id="verified">
+<h2>Verified<a class="headerlink" href="#verified" title="Link to this heading"></a></h2>
+<p>These servers have a valid TLS certificate signed by a trusted certificate authority. Connections are encrypted and the server identity is confirmed.</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="mud_detail/ip_129_212_167_54.html"><span class="doc">Aragond: the Chronicles</span></a> <button class="copy-btn tls-lock" data-host="aragond.net" data-port="9001" title="Copy TLS host and port" aria-label="Copy aragond.net port 9001 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1f512;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_192_99_201_165.html"><span class="doc">ChatMUD</span></a> <button class="copy-btn tls-lock" data-host="chatmud.com" data-port="7443" title="Copy TLS host and port" aria-label="Copy chatmud.com port 7443 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1f512;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_205_206_233_71.html"><span class="doc">Core MUD - Steve Edition</span></a> <button class="copy-btn tls-lock" data-host="www.coremud.org" data-port="4022" title="Copy TLS host and port" aria-label="Copy www.coremud.org port 4022 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1f512;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_64_224_71_222.html"><span class="doc">CRIMSON STAINED LANDS</span></a> <button class="copy-btn tls-lock" data-host="kbs-cloud.com" data-port="4001" title="Copy TLS host and port" aria-label="Copy kbs-cloud.com port 4001 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1f512;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_176_126_241_96.html"><span class="doc">Cryosphere</span></a> <button class="copy-btn tls-lock" data-host="cryosphere.net" data-port="6766" title="Copy TLS host and port" aria-label="Copy cryosphere.net port 6766 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1f512;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_176_126_241_96.html"><span class="doc">Cryosphere</span></a> <button class="copy-btn tls-lock" data-host="cryosphere.uk" data-port="6766" title="Copy TLS host and port" aria-label="Copy cryosphere.uk port 6766 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1f512;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_176_126_241_96.html"><span class="doc">Cryosphere</span></a> <button class="copy-btn tls-lock" data-host="cryosphere.net" data-port="6766" title="Copy TLS host and port" aria-label="Copy cryosphere.net port 6766 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1f512;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_138_197_134_82.html"><span class="doc">Dune</span></a> <button class="copy-btn tls-lock" data-host="dunemud.net" data-port="6788" title="Copy TLS host and port" aria-label="Copy dunemud.net port 6788 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1f512;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_52_28_187_130.html"><span class="doc">EternityMUD</span></a> <button class="copy-btn tls-lock" data-host="eternitymud.com" data-port="992" title="Copy TLS host and port" aria-label="Copy eternitymud.com port 992 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1f512;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_176_9_151_147.html"><span class="doc">Kingdoms of Kahara</span></a> <button class="copy-btn tls-lock" data-host="ancientmists.vineyard.haus" data-port="443" title="Copy TLS host and port" aria-label="Copy ancientmists.vineyard.haus port 443 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1f512;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_89_58_11_82.html"><span class="doc">MorgenGrauen</span></a> <button class="copy-btn tls-lock" data-host="mg.mud.de" data-port="4712" title="Copy TLS host and port" aria-label="Copy mg.mud.de port 4712 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1f512;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_45_79_146_119.html"><span class="doc">Penultimate Destination</span></a> <button class="copy-btn tls-lock" data-host="penultimatemush.com" data-port="9501" title="Copy TLS host and port" aria-label="Copy penultimatemush.com port 9501 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1f512;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_172_105_102_228.html"><span class="doc">StickMUD</span></a> <button class="copy-btn tls-lock" data-host="stickmud.com" data-port="7670" title="Copy TLS host and port" aria-label="Copy stickmud.com port 7670 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1f512;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_172_105_102_228.html"><span class="doc">StickMUD</span></a> <button class="copy-btn tls-lock" data-host="stickmud.com" data-port="7670" title="Copy TLS host and port" aria-label="Copy stickmud.com port 7670 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1f512;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_104_154_76_197.html"><span class="doc">The Eternal Fantasy</span></a> <button class="copy-btn tls-lock" data-host="eternalfantasy.org" data-port="3334" title="Copy TLS host and port" aria-label="Copy eternalfantasy.org port 3334 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1f512;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_70_226_30_1.html"><span class="doc">The Last Outpost</span></a> <button class="copy-btn tls-lock" data-host="last-outpost.com" data-port="4443" title="Copy TLS host and port" aria-label="Copy last-outpost.com port 4443 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1f512;</span></button></p></li>
+</ul>
+</section>
+<section id="expired">
+<h2>Expired<a class="headerlink" href="#expired" title="Link to this heading"></a></h2>
+<p>These servers support TLS but their certificate has expired. The connection is encrypted, but the certificate should be renewed.</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="mud_detail/ip_104_248_178_112.html"><span class="doc">Among The Stars TrekMUSH</span></a> <button class="copy-btn" data-host="ats.trekmush.org" data-port="1700" title="Copy host and port" aria-label="Copy ats.trekmush.org port 1700 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_154_16_79_77.html"><span class="doc">Blood of Dragons</span></a> <button class="copy-btn" data-host="bod.westeros.org" data-port="3001" title="Copy host and port" aria-label="Copy bod.westeros.org port 3001 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_217_155_36_23.html"><span class="doc">edgeofmidnight.org</span></a> <button class="copy-btn" data-host="edgeofmidnight.org" data-port="8011" title="Copy host and port" aria-label="Copy edgeofmidnight.org port 8011 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_83_96_255_184.html"><span class="doc">PennMUSH</span></a> <button class="copy-btn" data-host="eldertaleonline.com" data-port="7706" title="Copy host and port" aria-label="Copy eldertaleonline.com port 7706 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_96_126_108_175.html"><span class="doc">TempusMUD</span></a> <button class="copy-btn" data-host="mud.tempusmud.com" data-port="2023" title="Copy host and port" aria-label="Copy mud.tempusmud.com port 2023 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+</ul>
+</section>
+<section id="unverified">
+<h2>Unverified<a class="headerlink" href="#unverified" title="Link to this heading"></a></h2>
+<p>These servers support TLS but their certificate could not be verified. The certificate may be issued by an unknown certificate authority.</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="mud_detail/ip_216_167_189_31.html"><span class="doc">Flexible Survival</span></a> <button class="copy-btn" data-host="flexiblesurvival.com" data-port="2002" title="Copy host and port" aria-label="Copy flexiblesurvival.com port 2002 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_144_217_65_168.html"><span class="doc">Miriani</span></a> <button class="copy-btn" data-host="lisdude.com" data-port="1443" title="Copy host and port" aria-label="Copy lisdude.com port 1443 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_172_234_29_219.html"><span class="doc">SWmud</span></a> <button class="copy-btn" data-host="mud.swmud.org" data-port="7777" title="Copy host and port" aria-label="Copy mud.swmud.org port 7777 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_104_154_76_197.html"><span class="doc">TestEF</span></a> <button class="copy-btn" data-host="104.154.76.197" data-port="3334" title="Copy host and port" aria-label="Copy 104.154.76.197 port 3334 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+</ul>
+</section>
+<section id="self-signed">
+<h2>Self-Signed<a class="headerlink" href="#self-signed" title="Link to this heading"></a></h2>
+<p>These servers support TLS but use a self-signed certificate. The connection is encrypted, but the server identity cannot be verified by a trusted certificate authority.</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="mud_detail/ip_94_130_89_183.html"><span class="doc">Midgard</span></a> <button class="copy-btn" data-host="midgardmud.de" data-port="4712" title="Copy host and port" aria-label="Copy midgardmud.de port 4712 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+<li><p><a class="reference internal" href="mud_detail/ip_45_79_10_27.html"><span class="doc">PokemorphMUSH</span></a> <button class="copy-btn" data-host="mush.pokemorph.com" data-port="2223" title="Copy host and port" aria-label="Copy mush.pokemorph.com port 2223 to clipboard"><span class="copy-icon" aria-hidden="true">&#x1F4CB;</span></button></p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="protocols.html" class="btn btn-neutral float-left" title="Protocols" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="locations.html" class="btn btn-neutral float-right" title="Server Locations" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

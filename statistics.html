@@ -1,0 +1,808 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telnet MUDs Census: Statistics (2026.04.10)</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/dos-theme.css?v=05192265" />
+      <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/v/dt/dt-2.3.5/datatables.min.css" />
+
+  
+    <link rel="canonical" href="https://muds.modem.xyz/statistics.html" />
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=8337cb8a"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="_static/custom_table_sort.js?v=c75ee9c8"></script>
+      <script src="https://cdn.datatables.net/v/dt/dt-2.3.5/datatables.min.js"></script>
+      <script src="_static/activate_datatables.js?v=55fd1ba0"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Banner Gallery" href="banner_gallery.html" />
+    <link rel="prev" title="Introduction" href="introduction.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search"  style="background: #1a1a2e" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            Telnet MUDs Census
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="introduction.html">Introduction</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Statistics</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#codebases">Codebases</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#players-online-by-codebase">Players Online by Codebase</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#creation-years">Creation Years</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#port-distribution">Port Distribution</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#protocol-support">Protocol Support</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#telnet-option-negotiation">Telnet Option Negotiation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#encoding-distribution">Encoding Distribution</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#charset">CHARSET</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#binary">BINARY</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#server-locations">Server Locations</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#tls-ssl-support">TLS/SSL Support</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#common-escape-sequences">Common Escape Sequences</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="banner_gallery.html">Banner Gallery</a></li>
+<li class="toctree-l1"><a class="reference internal" href="mud_indices.html">MUD Indices</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #1a1a2e" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Telnet MUDs Census</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Statistics</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/statistics.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="statistics">
+<h1>Statistics<a class="headerlink" href="#statistics" title="Link to this heading"></a></h1>
+<p><em>Data collected 2026-04-10</em></p>
+<ul class="simple">
+<li><p><strong>Servers responding</strong>: 867</p></li>
+<li><p><strong>With MSSP data</strong>: 388</p></li>
+<li><p><strong>Unique protocol fingerprints</strong>: 188</p></li>
+<li><p><strong>Unique codebases</strong>: 69</p></li>
+<li><p><strong>TLS-enabled</strong>: 74</p></li>
+<li><p><strong>Total players online</strong>: 10495 <a class="footnote-reference brackets" href="#scan" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a></p></li>
+</ul>
+<p>These statistics reflect the most recent scan of all servers in the
+<a class="reference external" href="https://github.com/jquast/modem.xyz/blob/master/mudlist.txt">mudlist.txt</a> input list.
+Each server is probed using <a class="reference external" href="https://github.com/jquast/telnetlib3">telnetlib3</a>,
+which connects to each address, performs Telnet option negotiation,
+and collects any MSSP metadata the server provides.</p>
+<p>The charts below summarize data from servers that report
+MSSP metadata. Servers without MSSP appear in the
+<a class="reference internal" href="server_list.html"><span class="doc">Server List</span></a> but are not included in these breakdowns.</p>
+<section id="codebases">
+<h2>Codebases<a class="headerlink" href="#codebases" title="Link to this heading"></a></h2>
+<p>297 entries report a <code class="docutils literal notranslate"><span class="pre">CODEBASE</span></code> or <code class="docutils literal notranslate"><span class="pre">FAMILY</span></code> field via MSSP.
+Version numbers are stripped and known aliases are normalized to
+a canonical name (e.g. FluffOS and LDMud are counted as LPMud,
+Merc and SMAUG as DikuMUD, PennMUSH and ProtoMUCK as TinyMUD).</p>
+<figure class="align-center" id="id2">
+<a class="reference internal image-reference" href="_images/codebases.png"><img alt="Pie chart showing the most common codebases across all servers reporting MSSP data." src="_images/codebases.png" style="width: 800px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">Most common codebases (297 entries from MSSP data).</span><a class="headerlink" href="#id2" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="players-online-by-codebase">
+<h2>Players Online by Codebase<a class="headerlink" href="#players-online-by-codebase" title="Link to this heading"></a></h2>
+<figure class="align-center" id="id3">
+<a class="reference internal image-reference" href="_images/players_by_codebase.png"><img alt="Horizontal bar chart showing top codebases by total players online." src="_images/players_by_codebase.png" style="width: 800px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">Top codebases by total players online at scan time.</span><a class="headerlink" href="#id3" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="creation-years">
+<h2>Creation Years<a class="headerlink" href="#creation-years" title="Link to this heading"></a></h2>
+<figure class="align-center" id="id4">
+<a class="reference internal image-reference" href="_images/creation_years.png"><img alt="Bar chart showing when MUDs were created, by year, spanning from the earliest to the most recent." src="_images/creation_years.png" style="width: 800px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">When MUDs were created, by year, as reported via MSSP data.</span><a class="headerlink" href="#id4" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="port-distribution">
+<h2>Port Distribution<a class="headerlink" href="#port-distribution" title="Link to this heading"></a></h2>
+<figure class="align-center" id="id5">
+<a class="reference internal image-reference" href="_images/port_distribution.png"><img alt="Pie chart showing the most popular ports used by MUD servers." src="_images/port_distribution.png" style="width: 800px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">Most popular ports across all MUD servers.</span><a class="headerlink" href="#id5" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="protocol-support">
+<h2>Protocol Support<a class="headerlink" href="#protocol-support" title="Link to this heading"></a></h2>
+<figure class="align-center" id="id6">
+<a class="reference internal image-reference" href="_images/protocol_support.png"><img alt="Horizontal bar chart showing how many servers support each MUD protocol such as MSSP, GMCP, MSDP, and MCCP." src="_images/protocol_support.png" style="width: 800px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">MUD protocol support across all responding servers.</span><a class="headerlink" href="#id6" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="telnet-option-negotiation">
+<h2>Telnet Option Negotiation<a class="headerlink" href="#telnet-option-negotiation" title="Link to this heading"></a></h2>
+<figure class="align-center" id="id7">
+<a class="reference internal image-reference" href="_images/telnet_options.png"><img alt="Grouped bar chart comparing how many servers offer versus request each Telnet option during negotiation." src="_images/telnet_options.png" style="width: 800px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">Telnet options offered vs requested by servers during negotiation.</span><a class="headerlink" href="#id7" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="encoding-distribution">
+<h2>Encoding Distribution<a class="headerlink" href="#encoding-distribution" title="Link to this heading"></a></h2>
+<figure class="align-center" id="id8">
+<a class="reference internal image-reference" href="_images/encoding_distribution.png"><img alt="Pie chart showing the distribution of character encodings across all servers." src="_images/encoding_distribution.png" style="width: 800px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">Character encoding distribution (default: UTF-8).</span><a class="headerlink" href="#id8" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="charset">
+<h2>CHARSET<a class="headerlink" href="#charset" title="Link to this heading"></a></h2>
+<p>The default encoding of Telnet is the system locale, usually
+UTF-8. By strict compliance, without negotiation of BINARY
+transmission all protocol text <em>should</em> be limited to 7-bit
+ASCII. The encoding used <em>should</em> be negotiated by CHARSET.</p>
+<p>Any server capable of negotiating CHARSET or LANG through
+NEW_ENVIRON is also presumed to support BINARY, regardless
+of its response to the BINARY telnet option. In practice,
+many servers transmit 8-bit data without negotiating either
+mode.</p>
+<figure class="align-center" id="id9">
+<a class="reference internal image-reference" href="_images/charset.png"><img alt="Pie chart showing the proportion of servers that negotiate the CHARSET telnet option." src="_images/charset.png" style="width: 800px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">222 of 1063 servers negotiate CHARSET (20.9%).</span><a class="headerlink" href="#id9" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="binary">
+<h2>BINARY<a class="headerlink" href="#binary" title="Link to this heading"></a></h2>
+<figure class="align-center" id="id10">
+<a class="reference internal image-reference" href="_images/binary.png"><img alt="Pie chart showing the proportion of servers that negotiate the BINARY telnet option." src="_images/binary.png" style="width: 800px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">71 of 1063 servers negotiate BINARY (6.7%).</span><a class="headerlink" href="#id10" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="server-locations">
+<h2>Server Locations<a class="headerlink" href="#server-locations" title="Link to this heading"></a></h2>
+<figure class="align-center" id="id11">
+<a class="reference internal image-reference" href="_images/server_locations.png"><img alt="Pie chart showing the geographic distribution of servers by country." src="_images/server_locations.png" style="width: 800px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">Server locations by country.</span><a class="headerlink" href="#id11" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="tls-ssl-support">
+<h2>TLS/SSL Support<a class="headerlink" href="#tls-ssl-support" title="Link to this heading"></a></h2>
+<p>74 servers support TLS/SSL connections, either advertised
+via MSSP metadata or configured with the <code class="docutils literal notranslate"><span class="pre">ssl</span></code> keyword in the
+server list. See <a class="reference internal" href="tls.html"><span class="doc">Supporting TLS</span></a> for a full breakdown by certificate status.</p>
+<p>Although 20 servers report TLS support via MSSP variable <code class="docutils literal notranslate"><span class="pre">SSL</span></code> or <code class="docutils literal notranslate"><span class="pre">TLS=1</span></code>, they failed to negotiate TLS when requested and are not included in these totals.</p>
+<figure class="align-center" id="id12">
+<a class="reference internal image-reference" href="_images/tls_support.png"><img alt="Pie chart showing servers with TLS support vs without." src="_images/tls_support.png" style="width: 800px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">TLS-enabled servers vs servers without TLS.</span><a class="headerlink" href="#id12" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<figure class="align-center" id="id13">
+<a class="reference internal image-reference" href="_images/tls_certs.png"><img alt="Pie chart showing TLS certificate validation results." src="_images/tls_certs.png" style="width: 800px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">Certificate validation results for TLS-enabled servers.</span><a class="headerlink" href="#id13" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<figure class="align-center" id="id14">
+<a class="reference internal image-reference" href="_images/tls_by_codebase.png"><img alt="Stacked bar chart showing TLS support by codebase family." src="_images/tls_by_codebase.png" style="width: 800px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">TLS support breakdown by codebase family.</span><a class="headerlink" href="#id14" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="common-escape-sequences">
+<h2>Common Escape Sequences<a class="headerlink" href="#common-escape-sequences" title="Link to this heading"></a></h2>
+<p>Top 100 escape sequences by number of unique banners (of 1,063 total).</p>
+<table class="sphinx-datatable docutils align-default" id="id15">
+<caption><span class="caption-text">Common Escape Sequences</span><a class="headerlink" href="#id15" title="Link to this table"></a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>%</p></th>
+<th class="head"><p>Banners</p></th>
+<th class="head"><p>Sequence</p></th>
+<th class="head"><p>Name</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>31.7%</p></td>
+<td><p>337</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0m'</span></code></p></td>
+<td><p>SGR Reset</p></td>
+</tr>
+<tr class="row-odd"><td><p>16.2%</p></td>
+<td><p>172</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[1;37m'</span></code></p></td>
+<td><p>SGR Bold, White FG</p></td>
+</tr>
+<tr class="row-even"><td><p>14.8%</p></td>
+<td><p>157</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[1;33m'</span></code></p></td>
+<td><p>SGR Bold, Yellow FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>13.7%</p></td>
+<td><p>146</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[1;31m'</span></code></p></td>
+<td><p>SGR Bold, Red FG</p></td>
+</tr>
+<tr class="row-even"><td><p>12.8%</p></td>
+<td><p>136</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[1m'</span></code></p></td>
+<td><p>SGR Bold</p></td>
+</tr>
+<tr class="row-odd"><td><p>11.9%</p></td>
+<td><p>127</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[1;36m'</span></code></p></td>
+<td><p>SGR Bold, Cyan FG</p></td>
+</tr>
+<tr class="row-even"><td><p>11.5%</p></td>
+<td><p>122</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[37m'</span></code></p></td>
+<td><p>SGR White FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>10.7%</p></td>
+<td><p>114</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;37m'</span></code></p></td>
+<td><p>SGR Reset, White FG</p></td>
+</tr>
+<tr class="row-even"><td><p>10.6%</p></td>
+<td><p>113</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[7z'</span></code></p></td>
+<td><p>MXP Lock Locked</p></td>
+</tr>
+<tr class="row-odd"><td><p>9.6%</p></td>
+<td><p>102</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[32m'</span></code></p></td>
+<td><p>SGR Green FG</p></td>
+</tr>
+<tr class="row-even"><td><p>9.3%</p></td>
+<td><p>99</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[36m'</span></code></p></td>
+<td><p>SGR Cyan FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>9.1%</p></td>
+<td><p>97</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[31m'</span></code></p></td>
+<td><p>SGR Red FG</p></td>
+</tr>
+<tr class="row-even"><td><p>8.7%</p></td>
+<td><p>93</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[33m'</span></code></p></td>
+<td><p>SGR Yellow FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>8.7%</p></td>
+<td><p>92</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[1;32m'</span></code></p></td>
+<td><p>SGR Bold, Green FG</p></td>
+</tr>
+<tr class="row-even"><td><p>8.3%</p></td>
+<td><p>88</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[1;34m'</span></code></p></td>
+<td><p>SGR Bold, Blue FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>8.3%</p></td>
+<td><p>88</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[1;30m'</span></code></p></td>
+<td><p>SGR Bold, Black FG</p></td>
+</tr>
+<tr class="row-even"><td><p>7.6%</p></td>
+<td><p>81</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[34m'</span></code></p></td>
+<td><p>SGR Blue FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>7.1%</p></td>
+<td><p>76</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;31m'</span></code></p></td>
+<td><p>SGR Reset, Red FG</p></td>
+</tr>
+<tr class="row-even"><td><p>7.0%</p></td>
+<td><p>74</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;36m'</span></code></p></td>
+<td><p>SGR Reset, Cyan FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>6.7%</p></td>
+<td><p>71</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;33m'</span></code></p></td>
+<td><p>SGR Reset, Yellow FG</p></td>
+</tr>
+<tr class="row-even"><td><p>5.1%</p></td>
+<td><p>54</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[1;35m'</span></code></p></td>
+<td><p>SGR Bold, Magenta FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>4.9%</p></td>
+<td><p>52</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[2J'</span></code></p></td>
+<td><p>Erase Display</p></td>
+</tr>
+<tr class="row-even"><td><p>4.7%</p></td>
+<td><p>50</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;32m'</span></code></p></td>
+<td><p>SGR Reset, Green FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>4.3%</p></td>
+<td><p>46</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[H'</span></code></p></td>
+<td><p>Cursor Home</p></td>
+</tr>
+<tr class="row-even"><td><p>4.2%</p></td>
+<td><p>45</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[6z'</span></code></p></td>
+<td><p>MXP Lock Secure</p></td>
+</tr>
+<tr class="row-odd"><td><p>4.0%</p></td>
+<td><p>43</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;34m'</span></code></p></td>
+<td><p>SGR Reset, Blue FG</p></td>
+</tr>
+<tr class="row-even"><td><p>3.9%</p></td>
+<td><p>41</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;00m'</span></code></p></td>
+<td><p>SGR Reset, Reset</p></td>
+</tr>
+<tr class="row-odd"><td><p>3.8%</p></td>
+<td><p>40</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[35m'</span></code></p></td>
+<td><p>SGR Magenta FG</p></td>
+</tr>
+<tr class="row-even"><td><p>3.7%</p></td>
+<td><p>39</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;35m'</span></code></p></td>
+<td><p>SGR Reset, Magenta FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>3.5%</p></td>
+<td><p>37</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[1z'</span></code></p></td>
+<td><p>MXP Secure Line</p></td>
+</tr>
+<tr class="row-even"><td><p>3.3%</p></td>
+<td><p>35</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[30m'</span></code></p></td>
+<td><p>SGR Black FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>3.1%</p></td>
+<td><p>33</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[J'</span></code></p></td>
+<td><p>Erase Below</p></td>
+</tr>
+<tr class="row-even"><td><p>2.9%</p></td>
+<td><p>31</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;208m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>2.8%</p></td>
+<td><p>30</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;214m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-even"><td><p>2.7%</p></td>
+<td><p>29</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[m'</span></code></p></td>
+<td><p>SGR Reset (short)</p></td>
+</tr>
+<tr class="row-odd"><td><p>2.5%</p></td>
+<td><p>27</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[2;37;0m'</span></code></p></td>
+<td><p>SGR Dim, White FG, Reset</p></td>
+</tr>
+<tr class="row-even"><td><p>2.2%</p></td>
+<td><p>23</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[40m'</span></code></p></td>
+<td><p>SGR Black BG</p></td>
+</tr>
+<tr class="row-odd"><td><p>2.1%</p></td>
+<td><p>22</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;37;40m'</span></code></p></td>
+<td><p>SGR Reset, White FG, Black BG</p></td>
+</tr>
+<tr class="row-even"><td><p>1.7%</p></td>
+<td><p>18</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;145m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>1.6%</p></td>
+<td><p>17</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;231m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-even"><td><p>1.5%</p></td>
+<td><p>16</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[44m'</span></code></p></td>
+<td><p>SGR Blue BG</p></td>
+</tr>
+<tr class="row-odd"><td><p>1.3%</p></td>
+<td><p>14</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;0m'</span></code></p></td>
+<td><p>SGR Reset, Reset</p></td>
+</tr>
+<tr class="row-even"><td><p>1.3%</p></td>
+<td><p>14</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;102m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>1.1%</p></td>
+<td><p>12</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;1;31m'</span></code></p></td>
+<td><p>SGR Reset, Bold, Red FG</p></td>
+</tr>
+<tr class="row-even"><td><p>1.1%</p></td>
+<td><p>12</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[5m'</span></code></p></td>
+<td><p>SGR Blink</p></td>
+</tr>
+<tr class="row-odd"><td><p>1.0%</p></td>
+<td><p>11</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[2K'</span></code></p></td>
+<td><p>Erase Line</p></td>
+</tr>
+<tr class="row-even"><td><p>1.0%</p></td>
+<td><p>11</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;226m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>1.0%</p></td>
+<td><p>11</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[4m'</span></code></p></td>
+<td><p>SGR Underline</p></td>
+</tr>
+<tr class="row-even"><td><p>0.9%</p></td>
+<td><p>10</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;1;33m'</span></code></p></td>
+<td><p>SGR Reset, Bold, Yellow FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.9%</p></td>
+<td><p>10</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[41m'</span></code></p></td>
+<td><p>SGR Red BG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.8%</p></td>
+<td><p>9</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;1;37m'</span></code></p></td>
+<td><p>SGR Reset, Bold, White FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.8%</p></td>
+<td><p>9</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[1;44m'</span></code></p></td>
+<td><p>SGR Bold, Blue BG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.8%</p></td>
+<td><p>8</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;196m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.8%</p></td>
+<td><p>8</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;051m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.7%</p></td>
+<td><p>7</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;1;34m'</span></code></p></td>
+<td><p>SGR Reset, Bold, Blue FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.7%</p></td>
+<td><p>7</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;0;31m'</span></code></p></td>
+<td><p>SGR Reset, Reset, Red FG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.7%</p></td>
+<td><p>7</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;1;32m'</span></code></p></td>
+<td><p>SGR Reset, Bold, Green FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.7%</p></td>
+<td><p>7</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;248m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.7%</p></td>
+<td><p>7</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;37;0m'</span></code></p></td>
+<td><p>SGR Reset, White FG, Reset</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.7%</p></td>
+<td><p>7</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b'</span></code></p></td>
+<td><p>ESC (bare)</p></td>
+</tr>
+<tr class="row-even"><td><p>0.7%</p></td>
+<td><p>7</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[47m'</span></code></p></td>
+<td><p>SGR White BG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.7%</p></td>
+<td><p>7</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;088m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.7%</p></td>
+<td><p>7</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;1;30m'</span></code></p></td>
+<td><p>SGR Reset, Bold, Black FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.6%</p></td>
+<td><p>6</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;240m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.6%</p></td>
+<td><p>6</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;242m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.6%</p></td>
+<td><p>6</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[30;40m'</span></code></p></td>
+<td><p>SGR Black FG, Black BG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.6%</p></td>
+<td><p>6</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[1;30;47m'</span></code></p></td>
+<td><p>SGR Bold, Black FG, White BG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.6%</p></td>
+<td><p>6</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;030m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.5%</p></td>
+<td><p>5</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[1;1H'</span></code></p></td>
+<td><p>Cursor Home (1,1)</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.5%</p></td>
+<td><p>5</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;46m'</span></code></p></td>
+<td><p>SGR Reset, Cyan BG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.5%</p></td>
+<td><p>5</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;0;37m'</span></code></p></td>
+<td><p>SGR Reset, Reset, White FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.5%</p></td>
+<td><p>5</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;0;35m'</span></code></p></td>
+<td><p>SGR Reset, Reset, Magenta FG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.5%</p></td>
+<td><p>5</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;241m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.5%</p></td>
+<td><p>5</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;172m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.5%</p></td>
+<td><p>5</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;243m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.5%</p></td>
+<td><p>5</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;239m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.5%</p></td>
+<td><p>5</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b['</span></code></p></td>
+<td><p>CSI (truncated)</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.5%</p></td>
+<td><p>5</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[K'</span></code></p></td>
+<td><p>Erase to EOL</p></td>
+</tr>
+<tr class="row-even"><td><p>0.5%</p></td>
+<td><p>5</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[37;1m'</span></code></p></td>
+<td><p>SGR White FG, Bold</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.5%</p></td>
+<td><p>5</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[93m'</span></code></p></td>
+<td><p>SGR Bright Yellow FG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.5%</p></td>
+<td><p>5</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;34m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.5%</p></td>
+<td><p>5</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[37;40m'</span></code></p></td>
+<td><p>SGR White FG, Black BG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.5%</p></td>
+<td><p>5</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;100m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.5%</p></td>
+<td><p>5</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;028m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.5%</p></td>
+<td><p>5</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;033m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.4%</p></td>
+<td><p>4</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;0;36m'</span></code></p></td>
+<td><p>SGR Reset, Reset, Cyan FG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.4%</p></td>
+<td><p>4</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;0;32m'</span></code></p></td>
+<td><p>SGR Reset, Reset, Green FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.4%</p></td>
+<td><p>4</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;0;33m'</span></code></p></td>
+<td><p>SGR Reset, Reset, Yellow FG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.4%</p></td>
+<td><p>4</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;124m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.4%</p></td>
+<td><p>4</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[s'</span></code></p></td>
+<td><p>Save Cursor</p></td>
+</tr>
+<tr class="row-even"><td><p>0.4%</p></td>
+<td><p>4</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[36;1m'</span></code></p></td>
+<td><p>SGR Cyan FG, Bold</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.4%</p></td>
+<td><p>4</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[33;1m'</span></code></p></td>
+<td><p>SGR Yellow FG, Bold</p></td>
+</tr>
+<tr class="row-even"><td><p>0.4%</p></td>
+<td><p>4</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[30;1m'</span></code></p></td>
+<td><p>SGR Black FG, Bold</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.4%</p></td>
+<td><p>4</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[31;1m'</span></code></p></td>
+<td><p>SGR Red FG, Bold</p></td>
+</tr>
+<tr class="row-even"><td><p>0.4%</p></td>
+<td><p>4</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[37;47m'</span></code></p></td>
+<td><p>SGR White FG, White BG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.4%</p></td>
+<td><p>4</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[0;10m'</span></code></p></td>
+<td><p>SGR Reset, 10</p></td>
+</tr>
+<tr class="row-even"><td><p>0.4%</p></td>
+<td><p>4</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;227m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.4%</p></td>
+<td><p>4</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;15m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-even"><td><p>0.4%</p></td>
+<td><p>4</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;37m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.4%</p></td>
+<td><p>4</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">'\x1b[38;5;87m'</span></code></p></td>
+<td><p>SGR 256-color FG</p></td>
+</tr>
+</tbody>
+</table>
+<aside class="footnote-list brackets">
+<aside class="footnote brackets" id="scan" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">1</a><span class="fn-bracket">]</span></span>
+<p>measured 2026-04-10 at 14:13 UTC</p>
+</aside>
+</aside>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="introduction.html" class="btn btn-neutral float-left" title="Introduction" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="banner_gallery.html" class="btn btn-neutral float-right" title="Banner Gallery" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

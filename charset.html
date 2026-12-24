@@ -1,0 +1,151 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telnet MUDs Census: CHARSET (2026.03.02)</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/dos-theme.css?v=b1b1132f" />
+      <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/v/dt/dt-2.3.5/datatables.min.css" />
+
+  
+    <link rel="canonical" href="https://muds.modem.xyz/charset.html" />
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=082aa1fb"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="_static/custom_table_sort.js?v=d87d4085"></script>
+      <script src="https://cdn.datatables.net/v/dt/dt-2.3.5/datatables.min.js"></script>
+      <script src="_static/activate_datatables.js?v=55fd1ba0"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search"  style="background: #1a1a2e" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            Telnet MUDs Census
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+<li class="toctree-l1"><a class="reference internal" href="introduction.html">Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="statistics.html">Statistics</a></li>
+<li class="toctree-l1"><a class="reference internal" href="banner_gallery.html">Banner Gallery</a></li>
+<li class="toctree-l1"><a class="reference internal" href="mud_indices.html">MUD Indices</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #1a1a2e" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Telnet MUDs Census</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">CHARSET</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/charset.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="charset">
+<h1>CHARSET<a class="headerlink" href="#charset" title="Link to this heading"></a></h1>
+<p>The default encoding of Telnet is the system locale, usually
+UTF-8. By strict compliance, without negotiation of BINARY
+transmission all protocol text <em>should</em> be limited to 7-bit
+ASCII. The encoding used <em>should</em> be negotiated by CHARSET.</p>
+<p>Any server capable of negotiating CHARSET or LANG through
+NEW_ENVIRON is also presumed to support BINARY, regardless
+of its response to the BINARY telnet option. In practice,
+many servers transmit 8-bit data without negotiating either
+mode.</p>
+<figure class="align-center" id="id2">
+<a class="reference internal image-reference" href="_images/charset_binary.png"><img alt="Grouped bar chart comparing CHARSET and BINARY telnet option negotiation patterns." src="_images/charset_binary.png" style="width: 800px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">CHARSET and BINARY negotiation support.</span><a class="headerlink" href="#id2" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<section id="id1">
+<h2>CHARSET<a class="headerlink" href="#id1" title="Link to this heading"></a></h2>
+<p>206 of 917 servers negotiate CHARSET (22.5%).</p>
+<section id="bi-directional-25">
+<h3>Bi-directional (25)<a class="headerlink" href="#bi-directional-25" title="Link to this heading"></a></h3>
+</section>
+<section id="will-only-59">
+<h3>WILL only (59)<a class="headerlink" href="#will-only-59" title="Link to this heading"></a></h3>
+</section>
+<section id="do-only-122">
+<h3>DO only (122)<a class="headerlink" href="#do-only-122" title="Link to this heading"></a></h3>
+</section>
+</section>
+<section id="binary">
+<h2>BINARY<a class="headerlink" href="#binary" title="Link to this heading"></a></h2>
+<p>66 of 917 servers negotiate BINARY (7.2%).</p>
+<section id="bi-directional-32">
+<h3>Bi-directional (32)<a class="headerlink" href="#bi-directional-32" title="Link to this heading"></a></h3>
+</section>
+<section id="will-only-28">
+<h3>WILL only (28)<a class="headerlink" href="#will-only-28" title="Link to this heading"></a></h3>
+</section>
+<section id="do-only-6">
+<h3>DO only (6)<a class="headerlink" href="#do-only-6" title="Link to this heading"></a></h3>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

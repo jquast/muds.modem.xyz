@@ -1,0 +1,1298 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telnet MUDs Census: Fingerprints (2026.04.10)</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/dos-theme.css?v=05192265" />
+      <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/v/dt/dt-2.3.5/datatables.min.css" />
+
+  
+    <link rel="canonical" href="https://muds.modem.xyz/fingerprints.html" />
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=8337cb8a"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="_static/custom_table_sort.js?v=c75ee9c8"></script>
+      <script src="https://cdn.datatables.net/v/dt/dt-2.3.5/datatables.min.js"></script>
+      <script src="_static/activate_datatables.js?v=55fd1ba0"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="00a44c7e9506d3ae" href="server_detail/00a44c7e9506d3ae.html" />
+    <link rel="prev" title="Encodings" href="encodings.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search"  style="background: #1a1a2e" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            Telnet MUDs Census
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="introduction.html">Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="statistics.html">Statistics</a></li>
+<li class="toctree-l1"><a class="reference internal" href="banner_gallery.html">Banner Gallery</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="mud_indices.html">MUD Indices</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="server_list.html">Server List</a></li>
+<li class="toctree-l2"><a class="reference internal" href="codebases.html">Codebases</a></li>
+<li class="toctree-l2"><a class="reference internal" href="protocols.html">Protocols</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tls.html">Supporting TLS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="locations.html">Server Locations</a></li>
+<li class="toctree-l2"><a class="reference internal" href="encodings.html">Encodings</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">Fingerprints</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #1a1a2e" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Telnet MUDs Census</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="mud_indices.html">MUD Indices</a></li>
+      <li class="breadcrumb-item active">Fingerprints</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/fingerprints.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="fingerprints">
+<h1>Fingerprints<a class="headerlink" href="#fingerprints" title="Link to this heading"></a></h1>
+<p>A fingerprint is a hash of a server’s Telnet option negotiation
+behavior – which options it offers to the client, which it requests
+from the client, and which it refuses. Servers running the same software
+version typically produce identical fingerprints. A majority of servers
+perform no negotiation at all and share the same empty fingerprint.</p>
+<p>Click a fingerprint link to see the full negotiation details and all
+servers in that group.</p>
+<table class="field-descriptions docutils align-default" id="id1">
+<caption><span class="caption-text">Column Descriptions</span><a class="headerlink" href="#id1" title="Link to this table"></a></caption>
+<colgroup>
+<col style="width: 20.0%" />
+<col style="width: 80.0%" />
+</colgroup>
+<tbody>
+<tr class="row-odd"><td><p><strong>Fingerprint</strong></p></td>
+<td><p>Truncated hash identifying the negotiation pattern. Click to see the full detail page.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Servers</strong></p></td>
+<td><p>Number of servers sharing this exact negotiation behavior.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Offers</strong></p></td>
+<td><p>Telnet options the server offers (WILL) to the client during negotiation.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Requests</strong></p></td>
+<td><p>Telnet options the server requests (DO) from the client.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Examples</strong></p></td>
+<td><p>Sample server names sharing this fingerprint.</p></td>
+</tr>
+</tbody>
+</table>
+<table class="sphinx-datatable docutils align-default" id="id2">
+<caption><span class="caption-text">Protocol Fingerprints</span><a class="headerlink" href="#id2" title="Link to this table"></a></caption>
+<thead>
+<tr class="row-odd"><th class="head"><p>Fingerprint</p></th>
+<th class="head"><p>Servers</p></th>
+<th class="head"><p>Offers</p></th>
+<th class="head"><p>Requests</p></th>
+<th class="head"><p>Examples</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/e89ffa4fe5c32389.html#fp-e89ffa4fe5c32389"><span class="std std-ref">e89ffa4fe5c3…</span></a></p></td>
+<td><p>321</p></td>
+<td><p>none</p></td>
+<td><p>none</p></td>
+<td><p>146.190.15.104, 146.190.15.104, 146.190.15.104, ..</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/c2dd7d4e76383b41.html#fp-c2dd7d4e76383b41"><span class="std std-ref">c2dd7d4e7638…</span></a></p></td>
+<td><p>112</p></td>
+<td><p>none</p></td>
+<td><p>none</p></td>
+<td><p>104.37.189.44, 144.217.252.203, 15.157.195.64, …</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/2d1d3bcf28abae7b.html#fp-2d1d3bcf28abae7b"><span class="std std-ref">2d1d3bcf28ab…</span></a></p></td>
+<td><p>58</p></td>
+<td><p>none</p></td>
+<td><p>ATCP, CHARSET, MXP, NAWS, TTYP</p></td>
+<td><p>4Dimensions, Aarchon MUD, Abandoned Codex, … (+5</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/4f579dc442743eb8.html#fp-4f579dc442743eb8"><span class="std std-ref">4f579dc44274…</span></a></p></td>
+<td><p>35</p></td>
+<td><p>ECHO, GMCP, MCCP2, MSDP, MSSP,</p></td>
+<td><p>LINEMODE, MCCP2, MSSP, NAWS, T</p></td>
+<td><p>Aelandris, Arx: After the Reckoning, Deep Shadows</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/f96aa48abbc42633.html#fp-f96aa48abbc42633"><span class="std std-ref">f96aa48abbc4…</span></a></p></td>
+<td><p>31</p></td>
+<td><p>CHARSET, GMCP, MSSP, SGA</p></td>
+<td><p>NAWS, SGA, TTYPE</p></td>
+<td><p>Among The Stars TrekMUSH, Blood of Dragons, Cat’s</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/c405afe101fc3e8c.html#fp-c405afe101fc3e8c"><span class="std std-ref">c405afe101fc…</span></a></p></td>
+<td><p>27</p></td>
+<td><p>none</p></td>
+<td><p>NAWS, TTYPE</p></td>
+<td><p>149.202.59.89, 202.103.21.247, 61.160.23.27, … (</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/5fda562c200a52b3.html#fp-5fda562c200a52b3"><span class="std std-ref">5fda562c200a…</span></a></p></td>
+<td><p>24</p></td>
+<td><p>none</p></td>
+<td><p>NAWS, TTYPE</p></td>
+<td><p>114.32.122.32, 114.34.189.30, 180.153.120.36, …</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/093022be9af2e058.html#fp-093022be9af2e058"><span class="std std-ref">093022be9af2…</span></a></p></td>
+<td><p>24</p></td>
+<td><p>BINARY, CHARSET, EOR, SGA</p></td>
+<td><p>BINARY, CHARSET, EOR, NAWS, NE</p></td>
+<td><p>adults.mushpark.com, brazilmux.tinymux.org, cityof</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/b853cfd2acfc218d.html#fp-b853cfd2acfc218d"><span class="std std-ref">b853cfd2acfc…</span></a></p></td>
+<td><p>15</p></td>
+<td><p>ECHO, GMCP, MCCP2, MSSP, SGA,</p></td>
+<td><p>GMCP, LINEMODE, MCCP2, MSSP, M</p></td>
+<td><p>MidnightSun, sanctuary, 一世风云, … (+12)</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/886e1f8cbdfbe41f.html#fp-886e1f8cbdfbe41f"><span class="std std-ref">886e1f8cbdfb…</span></a></p></td>
+<td><p>14</p></td>
+<td><p>MCCP2</p></td>
+<td><p>none</p></td>
+<td><p>192.99.17.109, 50.16.123.54, 78.47.102.200, … (+</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/ba94558ba15cc5eb.html#fp-ba94558ba15cc5eb"><span class="std std-ref">ba94558ba15c…</span></a></p></td>
+<td><p>14</p></td>
+<td><p>none</p></td>
+<td><p>CHARSET, NAWS</p></td>
+<td><p>bardo.aresmush.com, brokenwindows.aresmush.com, de</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/0fadc0aac9fa71cb.html#fp-0fadc0aac9fa71cb"><span class="std std-ref">0fadc0aac9fa…</span></a></p></td>
+<td><p>11</p></td>
+<td><p>none</p></td>
+<td><p>GMCP, LINEMODE, MCCP2, MSSP, M</p></td>
+<td><p>Aranylaz, Bastard, BrutaliaII, … (+8)</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/21b109f81d69ce7e.html#fp-21b109f81d69ce7e"><span class="std std-ref">21b109f81d69…</span></a></p></td>
+<td><p>10</p></td>
+<td><p>GMCP, MCCP2, MSSP, ZMP</p></td>
+<td><p>MXP, NAWS, NEW_ENVIRON, TTYPE</p></td>
+<td><p>Archipelago, Discworld, Epitaph, … (+7)</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/33ebb6bbdfcdff81.html#fp-33ebb6bbdfcdff81"><span class="std std-ref">33ebb6bbdfcd…</span></a></p></td>
+<td><p>9</p></td>
+<td><p>MSSP, ZMP</p></td>
+<td><p>GMCP, MXP, NAWS, NEW_ENVIRON,</p></td>
+<td><p>*i4, A.HEGY, Dead Souls Dev, … (+6)</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/2582d677ba7e36e2.html#fp-2582d677ba7e36e2"><span class="std std-ref">2582d677ba7e…</span></a></p></td>
+<td><p>9</p></td>
+<td><p>none</p></td>
+<td><p>GMCP, MCCP2, MSP, MSSP, NAWS,</p></td>
+<td><p>auroraMUD, Insomnia, Primal Darkness-II, … (+6)</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/6ee5b43c3505410d.html#fp-6ee5b43c3505410d"><span class="std std-ref">6ee5b43c3505…</span></a></p></td>
+<td><p>8</p></td>
+<td><p>none</p></td>
+<td><p>NAWS, NEW_ENVIRON, TTYPE</p></td>
+<td><p>avpmud.com, Cryosphere, Cryosphere, … (+5)</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/184e96a12a718829.html#fp-184e96a12a718829"><span class="std std-ref">184e96a12a71…</span></a></p></td>
+<td><p>8</p></td>
+<td><p>GMCP, MSSP, ZMP</p></td>
+<td><p>MXP, NAWS, NEW_ENVIRON, TTYPE</p></td>
+<td><p>Doom of Lost Kingdoms (失落的國度), Icesus64, The Etern</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/98ef96f171413a1c.html#fp-98ef96f171413a1c"><span class="std std-ref">98ef96f17141…</span></a></p></td>
+<td><p>7</p></td>
+<td><p>none</p></td>
+<td><p>LINEMODE</p></td>
+<td><p>185.26.59.68, connect.vikingmud.org, geas.de, …</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/3b6c266bb93c9f3f.html#fp-3b6c266bb93c9f3f"><span class="std std-ref">3b6c266bb93c…</span></a></p></td>
+<td><p>7</p></td>
+<td><p>none</p></td>
+<td><p>MXP, NAWS, TTYPE</p></td>
+<td><p>Ages of Despair, Ages of Despair, Ages of Despair,</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/e9e1390d6941c201.html#fp-e9e1390d6941c201"><span class="std std-ref">e9e1390d6941…</span></a></p></td>
+<td><p>6</p></td>
+<td><p>BINARY, ECHO, SGA</p></td>
+<td><p>BINARY</p></td>
+<td><p>202.90.240.159, 73.183.161.134, bbs.pixelgrounds.n</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/4e3f6280260df409.html#fp-4e3f6280260df409"><span class="std std-ref">4e3f6280260d…</span></a></p></td>
+<td><p>6</p></td>
+<td><p>MCCP2, MSSP</p></td>
+<td><p>CHARSET, NAWS, TTYPE</p></td>
+<td><p>Aeronautica, Aeronautica, JipangMUCK, … (+3)</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/9e7fd90d3aff78af.html#fp-9e7fd90d3aff78af"><span class="std std-ref">9e7fd90d3aff…</span></a></p></td>
+<td><p>6</p></td>
+<td><p>MCCP2, MSP, MXP</p></td>
+<td><p>TTYPE</p></td>
+<td><p>ancientmists.vineyard.haus, ancientmists.vineyard.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/55d32831c087b3d6.html#fp-55d32831c087b3d6"><span class="std std-ref">55d32831c087…</span></a></p></td>
+<td><p>6</p></td>
+<td><p>EOR</p></td>
+<td><p>STATUS</p></td>
+<td><p>brigandine.org, cotn.subnigra.com, ds.enyc.org.uk,</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/a7f16e7eba19a9ae.html#fp-a7f16e7eba19a9ae"><span class="std std-ref">a7f16e7eba19…</span></a></p></td>
+<td><p>6</p></td>
+<td><p>BINARY, GMCP, MCCP2, MSDP, MSP</p></td>
+<td><p>GMCP, MCCP2, MSDP, MSP, MSSP,</p></td>
+<td><p>CoffeeMud, CoffeeMud Classic, CoffeeMud HardCore,</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/ca128b217cde653a.html#fp-ca128b217cde653a"><span class="std std-ref">ca128b217cde…</span></a></p></td>
+<td><p>6</p></td>
+<td><p>none</p></td>
+<td><p>CHARSET, NAWS, TTYPE</p></td>
+<td><p>MotM, Neighvada Nights, RanmaMUCK, … (+3)</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/67c4982951f1d2c9.html#fp-67c4982951f1d2c9"><span class="std std-ref">67c4982951f1…</span></a></p></td>
+<td><p>5</p></td>
+<td><p>SGA</p></td>
+<td><p>LINEMODE</p></td>
+<td><p>136.144.155.250, asgard.aardmud.org, kludgemush.co</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/8d56988a297530ac.html#fp-8d56988a297530ac"><span class="std std-ref">8d56988a2975…</span></a></p></td>
+<td><p>5</p></td>
+<td><p>ATCP, EOR, GMCP, MCCP2, MSSP</p></td>
+<td><p>TTYPE</p></td>
+<td><p>achaea.com, Aetolia, the Midnight Age, imperian.co</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/9471858421695f58.html#fp-9471858421695f58"><span class="std std-ref">947185842169…</span></a></p></td>
+<td><p>5</p></td>
+<td><p>EOR</p></td>
+<td><p>none</p></td>
+<td><p>cave.extricate.org, dark-legacy.com, slack.nosuchl</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/47422ef44d0aacad.html#fp-47422ef44d0aacad"><span class="std std-ref">47422ef44d0a…</span></a></p></td>
+<td><p>5</p></td>
+<td><p>ECHO, MCCP2, MSDP, MSP, MSSP,</p></td>
+<td><p>ATCP, CHARSET, MXP, NAWS, TTYP</p></td>
+<td><p>Cowboy Bebop: The Galactic Bounty, Dark Lair, Gund</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/8b172e96e2aa2c73.html#fp-8b172e96e2aa2c73"><span class="std std-ref">8b172e96e2aa…</span></a></p></td>
+<td><p>5</p></td>
+<td><p>none</p></td>
+<td><p>NAWS</p></td>
+<td><p>dbzfe.com, hades-talker.org, muck.hereliemonsters.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/19be77171c26104c.html#fp-19be77171c26104c"><span class="std std-ref">19be77171c26…</span></a></p></td>
+<td><p>5</p></td>
+<td><p>ECHO, GMCP, MSDP, MSSP, MXP, S</p></td>
+<td><p>LINEMODE, NAWS, TTYPE</p></td>
+<td><p>Fertile Ashes, Mygame, Mygame, … (+2)</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/a8a260cc4662430c.html#fp-a8a260cc4662430c"><span class="std std-ref">a8a260cc4662…</span></a></p></td>
+<td><p>5</p></td>
+<td><p>none</p></td>
+<td><p>none</p></td>
+<td><p>halcyon.bluecows.com, trollattack.com, windows93.n</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/2d058bc35204108b.html#fp-2d058bc35204108b"><span class="std std-ref">2d058bc35204…</span></a></p></td>
+<td><p>5</p></td>
+<td><p>MSSP</p></td>
+<td><p>none</p></td>
+<td><p>lisdude.com, prometheus-enterprises.com, Rites of</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/1510000ae49b130d.html#fp-1510000ae49b130d"><span class="std std-ref">1510000ae49b…</span></a></p></td>
+<td><p>5</p></td>
+<td><p>MSSP</p></td>
+<td><p>MXP, NAWS, TTYPE</p></td>
+<td><p>大神小站Ⅲ, 大神小站Ⅲ, 大神小站Ⅲ, … (+2)</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/d829a62e22869ca7.html#fp-d829a62e22869ca7"><span class="std std-ref">d829a62e2286…</span></a></p></td>
+<td><p>4</p></td>
+<td><p>none</p></td>
+<td><p>MXP, NAWS, NEW_ENVIRON, TTYPE</p></td>
+<td><p>82.68.167.68, Nanvaent, Nanvaent, … (+1)</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/00a44c7e9506d3ae.html#fp-00a44c7e9506d3ae"><span class="std std-ref">00a44c7e9506…</span></a></p></td>
+<td><p>4</p></td>
+<td><p>AARDWOLF, ATCP, GMCP, MCCP2</p></td>
+<td><p>AARDWOLF, NAWS, TTYPE</p></td>
+<td><p>aardmud.org, aardmud.org, aardmud.org, … (+1)</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/69b479d9c26ec2e2.html#fp-69b479d9c26ec2e2"><span class="std std-ref">69b479d9c26e…</span></a></p></td>
+<td><p>4</p></td>
+<td><p>none</p></td>
+<td><p>ATCP, CHARSET, MXP, NAWS, SGA,</p></td>
+<td><p>Abandoned Realms, Dragon Swords MUD, Dragons Domai</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/55fe324b0bc78530.html#fp-55fe324b0bc78530"><span class="std std-ref">55fe324b0bc7…</span></a></p></td>
+<td><p>4</p></td>
+<td><p>MSP, MSSP</p></td>
+<td><p>none</p></td>
+<td><p>alteraeon.com, alteraeon.com, alteraeon.com, … (</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/c23499a2f4a6acb4.html#fp-c23499a2f4a6acb4"><span class="std std-ref">c23499a2f4a6…</span></a></p></td>
+<td><p>4</p></td>
+<td><p>ECHO, MSDP, MSP, MSSP, MXP</p></td>
+<td><p>ATCP, CHARSET, MXP, NAWS, TTYP</p></td>
+<td><p>Anarchy MUD, Erion MUD, KallistiMUD, … (+1)</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/3368c85b2d113f3c.html#fp-3368c85b2d113f3c"><span class="std std-ref">3368c85b2d11…</span></a></p></td>
+<td><p>4</p></td>
+<td><p>BINARY, ECHO, SGA, STATUS</p></td>
+<td><p>ECHO, LFLOW, NAWS, NEW_ENVIRON</p></td>
+<td><p>aod.genesismuds.com, mud2.com, twilitdreams.genesi</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/8123d00386f45010.html#fp-8123d00386f45010"><span class="std std-ref">8123d00386f4…</span></a></p></td>
+<td><p>4</p></td>
+<td><p>BINARY, CHARSET, ECHO, GMCP, M</p></td>
+<td><p>GMCP, MCCP2, MSDP, MSP, MSSP,</p></td>
+<td><p>Astaria, Icesus, LIMA, … (+1)</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/669fa8b4daf4d932.html#fp-669fa8b4daf4d932"><span class="std std-ref">669fa8b4daf4…</span></a></p></td>
+<td><p>4</p></td>
+<td><p>SGA</p></td>
+<td><p>SGA</p></td>
+<td><p>Battle Fantasia, Champions MUSH, Sheltering Sky: C</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/79201233eb845dd6.html#fp-79201233eb845dd6"><span class="std std-ref">79201233eb84…</span></a></p></td>
+<td><p>4</p></td>
+<td><p>none</p></td>
+<td><p>CHARSET, GMCP, MXP, NAWS, TTYP</p></td>
+<td><p>Chronicles of Krynn, Lumen et Umbra, LuminariMUD,</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/6f760814123baeb7.html#fp-6f760814123baeb7"><span class="std std-ref">6f760814123b…</span></a></p></td>
+<td><p>4</p></td>
+<td><p>none</p></td>
+<td><p>TTYPE</p></td>
+<td><p>connect.qmud.org, FieryMUD, mud.nemesis.de, … (+</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/4bf9c4a457402b1d.html#fp-4bf9c4a457402b1d"><span class="std std-ref">4bf9c4a45740…</span></a></p></td>
+<td><p>4</p></td>
+<td><p>none</p></td>
+<td><p>CHARSET, NAWS</p></td>
+<td><p>dragonflydreams.aresmush.com, drygulch.aresmush.co</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/fc3ff80640fda031.html#fp-fc3ff80640fda031"><span class="std std-ref">fc3ff80640fd…</span></a></p></td>
+<td><p>4</p></td>
+<td><p>CHARSET, ECHO, GMCP, MSSP, SGA</p></td>
+<td><p>none</p></td>
+<td><p>Genesis, Sanity’s Edge, Warlock, … (+1)</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/4c3054f2191e9619.html#fp-4c3054f2191e9619"><span class="std std-ref">4c3054f2191e…</span></a></p></td>
+<td><p>4</p></td>
+<td><p>none</p></td>
+<td><p>NAWS</p></td>
+<td><p>imperial.modeemi.fi, imperium.genesismuds.com, los</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/84c84df8b6c8729e.html#fp-84c84df8b6c8729e"><span class="std std-ref">84c84df8b6c8…</span></a></p></td>
+<td><p>4</p></td>
+<td><p>none</p></td>
+<td><p>LINEMODE, NAWS, TTYPE</p></td>
+<td><p>medievia.com, MorgenGrauen, MorgenGrauen, … (+1)</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/30d07f98d9d1637f.html#fp-30d07f98d9d1637f"><span class="std std-ref">30d07f98d9d1…</span></a></p></td>
+<td><p>3</p></td>
+<td><p>BINARY, ECHO, GMCP, MSDP, MSP,</p></td>
+<td><p>TTYPE</p></td>
+<td><p>138.68.247.72, 172.105.94.5, dragonage.pocketmud.c</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/fb9ec5ff6a160169.html#fp-fb9ec5ff6a160169"><span class="std std-ref">fb9ec5ff6a16…</span></a></p></td>
+<td><p>3</p></td>
+<td><p>CHARSET, GMCP, MSSP, SGA</p></td>
+<td><p>LINEMODE, NAWS, SGA, TTYPE</p></td>
+<td><p>Among The Stars TrekMUSH, bod.westeros.org, Pokemo</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/fb1fd957906b9931.html#fp-fb1fd957906b9931"><span class="std std-ref">fb1fd957906b…</span></a></p></td>
+<td><p>3</p></td>
+<td><p>GMCP, MSSP</p></td>
+<td><p>NEW_ENVIRON, TTYPE</p></td>
+<td><p>ChatMUD, ChatMUD, Mongoose</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/ae09b3eae62681eb.html#fp-ae09b3eae62681eb"><span class="std std-ref">ae09b3eae626…</span></a></p></td>
+<td><p>3</p></td>
+<td><p>EOR, MSSP, MXP, SGA</p></td>
+<td><p>TTYPE</p></td>
+<td><p>CRIMSON STAINED LANDS, CRIMSON STAINED LANDS, CRIM</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/195bae7111647e9e.html#fp-195bae7111647e9e"><span class="std std-ref">195bae711164…</span></a></p></td>
+<td><p>3</p></td>
+<td><p>none</p></td>
+<td><p>GMCP, MCCP2, MSDP, MSP, MSSP,</p></td>
+<td><p>Fixing the Volatile, Fixing the Volatile, Mystic</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/4305c7e02be02e5d.html#fp-4305c7e02be02e5d"><span class="std std-ref">4305c7e02be0…</span></a></p></td>
+<td><p>3</p></td>
+<td><p>ECHO, SGA</p></td>
+<td><p>none</p></td>
+<td><p>mtrek.com, mw.muddywaters.org, void.greenfinch.com</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/5784853734154710.html#fp-5784853734154710"><span class="std std-ref">578485373415…</span></a></p></td>
+<td><p>3</p></td>
+<td><p>MXP</p></td>
+<td><p>TTYPE</p></td>
+<td><p>mush.elendor.net, mush.elendor.net, zombiemud.net</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/f1e6d36fd33fb31e.html#fp-f1e6d36fd33fb31e"><span class="std std-ref">f1e6d36fd33f…</span></a></p></td>
+<td><p>3</p></td>
+<td><p>CHARSET, GMCP, MSP, MSSP, MXP</p></td>
+<td><p>NAWS, NEW_ENVIRON, TTYPE</p></td>
+<td><p>StickMUD, StickMUD, StickMUD</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/dcd8e96ab95bbf4a.html#fp-dcd8e96ab95bbf4a"><span class="std std-ref">dcd8e96ab95b…</span></a></p></td>
+<td><p>3</p></td>
+<td><p>GMCP, MCCP2</p></td>
+<td><p>NAWS, TTYPE</p></td>
+<td><p>towers.t2tmud.org, towers.t2tmud.org, towers.t2tmu</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/4f99ee0c30791dde.html#fp-4f99ee0c30791dde"><span class="std std-ref">4f99ee0c3079…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>BINARY, ECHO, GMCP, MSDP, MSP,</p></td>
+<td><p>TTYPE</p></td>
+<td><p>15.204.237.15, Scannerhead MUD</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/c52744e99e43f555.html#fp-c52744e99e43f555"><span class="std std-ref">c52744e99e43…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>GMCP</p></td>
+<td><p>TTYPE</p></td>
+<td><p>170.249.198.110, play.theforsakenlands.com</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/eb44f19930ffdba3.html#fp-eb44f19930ffdba3"><span class="std std-ref">eb44f19930ff…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>SGA</p></td>
+<td><p>LINEMODE, NAWS, SGA, TTYPE</p></td>
+<td><p>67.205.140.34, dynamix.fansi.org</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/e6f30c38d43c0caf.html#fp-e6f30c38d43c0caf"><span class="std std-ref">e6f30c38d43c…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>EOR, MCCP2</p></td>
+<td><p>none</p></td>
+<td><p>abandoned.org, turf.org</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/3962dbc65d7d0ef2.html#fp-3962dbc65d7d0ef2"><span class="std std-ref">3962dbc65d7d…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>BINARY, CHARSET, ECHO, GMCP, M</p></td>
+<td><p>GMCP, MCCP2, MSDP, MSP, MSSP,</p></td>
+<td><p>Accursed-Lands, Threshold</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/36797ae166e41836.html#fp-36797ae166e41836"><span class="std std-ref">36797ae166e4…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>ECHO, GMCP, MSSP, SGA</p></td>
+<td><p>none</p></td>
+<td><p>Ancient Empires MUD, Demon’s Gate</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/527e95e888a36342.html#fp-527e95e888a36342"><span class="std std-ref">527e95e888a3…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>MSDP, MSP, MSSP</p></td>
+<td><p>ATCP, CHARSET, MXP, NAWS, TTYP</p></td>
+<td><p>Aragond: the Chronicles, Aragond: the Chronicles</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/e389c5cd645ab5c0.html#fp-e389c5cd645ab5c0"><span class="std std-ref">e389c5cd645a…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>EOR</p></td>
+<td><p>LINEMODE, NAWS, NEW_ENVIRON, T</p></td>
+<td><p>avalon.mud.de, avalon.mud.de</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/f9092aef0ae576de.html#fp-f9092aef0ae576de"><span class="std std-ref">f9092aef0ae5…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>GMCP, MSSP</p></td>
+<td><p>none</p></td>
+<td><p>Darkwind, jorm.kurowski.xyz</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/1ffdc4edb01a747b.html#fp-1ffdc4edb01a747b"><span class="std std-ref">1ffdc4edb01a…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>ECHO, GMCP, MCCP2, MSSP, ZMP</p></td>
+<td><p>GMCP, MCCP2, MSSP, NAWS, NEW_E</p></td>
+<td><p>Desolation, TestEF</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/0b96f7d460142c5f.html#fp-0b96f7d460142c5f"><span class="std std-ref">0b96f7d46014…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>none</p></td>
+<td><p>LINEMODE, NAWS, NEW_ENVIRON, T</p></td>
+<td><p>Dragonfire MUD, wunderland.mud.de</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/2c78aeed81164c85.html#fp-2c78aeed81164c85"><span class="std std-ref">2c78aeed8116…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>MXP</p></td>
+<td><p>none</p></td>
+<td><p>dreamscapes.dyn.dhs.org, godwars.net</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/8f23c65359946140.html#fp-8f23c65359946140"><span class="std std-ref">8f23c6535994…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>GMCP, MSDP, MSP, MSSP</p></td>
+<td><p>MXP, TTYPE</p></td>
+<td><p>edgeofmidnight.org, edgeofmidnight.org</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/dcdd94956d2d7a96.html#fp-dcdd94956d2d7a96"><span class="std std-ref">dcdd94956d2d…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>none</p></td>
+<td><p>GMCP, MCCP2, MSSP, NAWS, NEW_E</p></td>
+<td><p>Elephant, Universes</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/2bd893fec88bd438.html#fp-2bd893fec88bd438"><span class="std std-ref">2bd893fec88b…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>ECHO, GMCP, MSDP, MSP, MSSP, M</p></td>
+<td><p>ATCP, CHARSET, MXP, NAWS, TTYP</p></td>
+<td><p>End of Time, StockMUD [ROM]</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/5e005f1586a510d1.html#fp-5e005f1586a510d1"><span class="std std-ref">5e005f1586a5…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>BINARY, CHARSET, ECHO, GMCP, M</p></td>
+<td><p>GMCP, MCCP2, MSP, MSSP, MXP, N</p></td>
+<td><p>EyeMUD, Rise of Praxis</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/45e09cb239207403.html#fp-45e09cb239207403"><span class="std std-ref">45e09cb23920…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>none</p></td>
+<td><p>ATCP, CHARSET, GMCP, MXP, NAWS</p></td>
+<td><p>JediMUD, MadROM</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/ecd2a97a87ee23d4.html#fp-ecd2a97a87ee23d4"><span class="std std-ref">ecd2a97a87ee…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>ECHO</p></td>
+<td><p>none</p></td>
+<td><p>lotn.kodakcomputers.com, moo.squidsoft.net</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/5258a6c7071e23fb.html#fp-5258a6c7071e23fb"><span class="std std-ref">5258a6c7071e…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>none</p></td>
+<td><p>BINARY, LINEMODE, NAWS, TTYPE</p></td>
+<td><p>Midgard, Midgard</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/9aa8b85bb2525a87.html#fp-9aa8b85bb2525a87"><span class="std std-ref">9aa8b85bb252…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>none</p></td>
+<td><p>TTYPE</p></td>
+<td><p>minstrelhall.com, torilmud.org</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/bad9899c075109ba.html#fp-bad9899c075109ba"><span class="std std-ref">bad9899c0751…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>none</p></td>
+<td><p>NAWS, SGA, TTYPE</p></td>
+<td><p>mud.fataldimensions.nl, tymemud.com</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/87bf69b65eb785ac.html#fp-87bf69b65eb785ac"><span class="std std-ref">87bf69b65eb7…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>MSSP</p></td>
+<td><p>CHARSET, NAWS, TTYPE</p></td>
+<td><p>NoirHaven, TouhouMUCK</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/664af4df07ef9a83.html#fp-664af4df07ef9a83"><span class="std std-ref">664af4df07ef…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>none</p></td>
+<td><p>ATCP, CHARSET, MXP, NAWS, NEW_</p></td>
+<td><p>Petria, Petria</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/57036e1ae4c68cdb.html#fp-57036e1ae4c68cdb"><span class="std std-ref">57036e1ae4c6…</span></a></p></td>
+<td><p>2</p></td>
+<td><p>ECHO, SGA</p></td>
+<td><p>SGA</p></td>
+<td><p>realm.majicrealm.com, vintagecomputing.com</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/7f882d432a2af25e.html#fp-7f882d432a2af25e"><span class="std std-ref">7f882d432a2a…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>BINARY, ECHO, GMCP, MSDP, MSP</p></td>
+<td><p>MXP, TTYPE</p></td>
+<td><p>139.162.249.62</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/c75b6aeeae7b041b.html#fp-c75b6aeeae7b041b"><span class="std std-ref">c75b6aeeae7b…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>ECHO, GMCP, MSDP, MSP, MXP</p></td>
+<td><p>CHARSET, MXP, NAWS, SGA, TTYPE</p></td>
+<td><p>176.9.151.147</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/292c74dd90827f3a.html#fp-292c74dd90827f3a"><span class="std std-ref">292c74dd9082…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>EOR, SGA</p></td>
+<td><p>EOR, NAWS, SGA</p></td>
+<td><p>216.136.9.21</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/0532bfc07a52c110.html#fp-0532bfc07a52c110"><span class="std std-ref">0532bfc07a52…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>GMCP, MXP</p></td>
+<td><p>LINEMODE, TTYPE</p></td>
+<td><p>44.235.126.228</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/bc91d50e59b84228.html#fp-bc91d50e59b84228"><span class="std std-ref">bc91d50e59b8…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>SGA</p></td>
+<td><p>NAWS</p></td>
+<td><p>97.115.95.251</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/d802c250e4356762.html#fp-d802c250e4356762"><span class="std std-ref">d802c250e435…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>ECHO, GMCP, MSDP, MSP, MSSP, M</p></td>
+<td><p>ATCP, CHARSET, MXP, NAWS, SGA,</p></td>
+<td><p>Aelisus</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/ba132668606f84be.html#fp-ba132668606f84be"><span class="std std-ref">ba132668606f…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>ECHO, MSDP, MSP, MSSP, MXP</p></td>
+<td><p>ATCP, CHARSET, MXP, NAWS, TTYP</p></td>
+<td><p>Age of Heroes</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/1503a995249b3dd5.html#fp-1503a995249b3dd5"><span class="std std-ref">1503a995249b…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>BINARY, CHARSET, ECHO, EOR, GM</p></td>
+<td><p>BINARY, CHARSET, LINEMODE, MXP</p></td>
+<td><p>AgeOfHeroes</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/242e20a932718480.html#fp-242e20a932718480"><span class="std std-ref">242e20a93271…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>BINARY, CHARSET, LINEMODE, MXP</p></td>
+<td><p>AgeOfHeroes</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/fb1f940068564887.html#fp-fb1f940068564887"><span class="std std-ref">fb1f94006856…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>EOR, MCCP2</p></td>
+<td><p>BINARY</p></td>
+<td><p>aladon.sovintel.ru</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/0fd4d37adba59b53.html#fp-0fd4d37adba59b53"><span class="std std-ref">0fd4d37adba5…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>GMCP</p></td>
+<td><p>none</p></td>
+<td><p>aow.lol</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/7485c39acf9501fe.html#fp-7485c39acf9501fe"><span class="std std-ref">7485c39acf95…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>MSDP, MSP, MSSP, MXP</p></td>
+<td><p>ATCP, CHARSET, GMCP, MXP, NAWS</p></td>
+<td><p>Awakened Worlds CE</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/853c197bac0efe57.html#fp-853c197bac0efe57"><span class="std std-ref">853c197bac0e…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>MCCP2, MXP</p></td>
+<td><p>BINARY</p></td>
+<td><p>balderdash.su</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/6967692ac642011e.html#fp-6967692ac642011e"><span class="std std-ref">6967692ac642…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>ATCP, MXP</p></td>
+<td><p>BlackMUD</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/09d78d9fad3141bf.html#fp-09d78d9fad3141bf"><span class="std std-ref">09d78d9fad31…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>AARDWOLF, ATCP, ECHO, GMCP, MC</p></td>
+<td><p>LINEMODE, TTYPE</p></td>
+<td><p>british-legends.com</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/3b294c266f373a74.html#fp-3b294c266f373a74"><span class="std std-ref">3b294c266f37…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>LINEMODE, MXP, NAWS, NEW_ENVIR</p></td>
+<td><p>brutalia2.avantek.hu</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/8ab4cae0ad6fbef5.html#fp-8ab4cae0ad6fbef5"><span class="std std-ref">8ab4cae0ad6f…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>ECHO, MCCP2, MSDP, MSP, MSSP,</p></td>
+<td><p>ATCP, CHARSET, GMCP, MXP, NAWS</p></td>
+<td><p>CallandorMud</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/53ad3fa4d2cba92f.html#fp-53ad3fa4d2cba92f"><span class="std std-ref">53ad3fa4d2cb…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>CHARSET, MXP, NAWS, NEW_ENVIRO</p></td>
+<td><p>ChaosMUD</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/82a8d53b26a1577c.html#fp-82a8d53b26a1577c"><span class="std std-ref">82a8d53b26a1…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>CHARSET, ECHO, GMCP, MSP, MSSP</p></td>
+<td><p>MXP, NAWS, NEW_ENVIRON, TTYPE</p></td>
+<td><p>Cheeseworld</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/3dc27f894ea465a2.html#fp-3dc27f894ea465a2"><span class="std std-ref">3dc27f894ea4…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>MSSP</p></td>
+<td><p>NAWS, TTYPE</p></td>
+<td><p>Chronicles of Ivalice: Emberstrand</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/b2663da2351cff01.html#fp-b2663da2351cff01"><span class="std std-ref">b2663da2351c…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>GMCP, MCCP2, MSSP</p></td>
+<td><p>NEW_ENVIRON</p></td>
+<td><p>Cleft of Dimensions</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/82b66ef6a3b88eab.html#fp-82b66ef6a3b88eab"><span class="std std-ref">82b66ef6a3b8…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>GMCP, MSDP, MSP, MSSP, MXP, NA</p></td>
+<td><p>Core MUD - Steve Edition</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/ff2578355c4ee880.html#fp-ff2578355c4ee880"><span class="std std-ref">ff2578355c4e…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>GMCP, MCCP2, MSDP, MSP, MSSP,</p></td>
+<td><p>Core MUD - Steve Edition</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/1b9dcf16139ceb31.html#fp-1b9dcf16139ceb31"><span class="std std-ref">1b9dcf16139c…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>SGA</p></td>
+<td><p>LINEMODE, NAWS, TTYPE</p></td>
+<td><p>cptalker.com</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/b2b0ac51b11a0b3d.html#fp-b2b0ac51b11a0b3d"><span class="std std-ref">b2b0ac51b11a…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>MCCP2, MXP, TTYPE</p></td>
+<td><p>cthulhumud.com</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/2d84e99d87364e37.html#fp-2d84e99d87364e37"><span class="std std-ref">2d84e99d8736…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>NEW_ENVIRON</p></td>
+<td><p>darkwiz.org</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/bfeffcbf64252cce.html#fp-bfeffcbf64252cce"><span class="std std-ref">bfeffcbf6425…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>CHARSET</p></td>
+<td><p>none</p></td>
+<td><p>dbinfinity.bounceme.net</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/c39a44d3d00bc153.html#fp-c39a44d3d00bc153"><span class="std std-ref">c39a44d3d00b…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>ATCP, CHARSET, NAWS, TTYPE</p></td>
+<td><p>Death Rising: Rebirth</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/2053a8d9edf1ffcb.html#fp-2053a8d9edf1ffcb"><span class="std std-ref">2053a8d9edf1…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>ECHO, NAWS, TTYPE</p></td>
+<td><p>Dei Delle Ere</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/e06191ec9a8c72cd.html#fp-e06191ec9a8c72cd"><span class="std std-ref">e06191ec9a8c…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>BINARY, CHARSET, ECHO, GMCP, M</p></td>
+<td><p>GMCP, MCCP2, MSP, MSSP, NAWS,</p></td>
+<td><p>Dreamverse</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/34cd7ad357cb7f50.html#fp-34cd7ad357cb7f50"><span class="std std-ref">34cd7ad357cb…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>CHARSET, EOR, GMCP, MSSP</p></td>
+<td><p>EOR, NAWS, TTYPE</p></td>
+<td><p>Dune</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/8c7db78b3c995be8.html#fp-8c7db78b3c995be8"><span class="std std-ref">8c7db78b3c99…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>CHARSET, EOR, GMCP, MCCP2, MSS</p></td>
+<td><p>EOR, NAWS, TTYPE</p></td>
+<td><p>Dune</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/cdbdaaf8df581f5c.html#fp-cdbdaaf8df581f5c"><span class="std std-ref">cdbdaaf8df58…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>ECHO, SGA</p></td>
+<td><p>NAWS</p></td>
+<td><p>dungeon.name</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/8c052dd75040e3af.html#fp-8c052dd75040e3af"><span class="std std-ref">8c052dd75040…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>MSP, MXP</p></td>
+<td><p>eotl.org</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/2734eb536490d7fc.html#fp-2734eb536490d7fc"><span class="std std-ref">2734eb536490…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>ECHO, EOR, MCCP2, MSSP, SGA, S</p></td>
+<td><p>MCCP2, MSSP, NAWS, NEW_ENVIRON</p></td>
+<td><p>EternityMUD</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/827522b80773a62a.html#fp-827522b80773a62a"><span class="std std-ref">827522b80773…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>ECHO, EOR, MSSP, SGA, STATUS</p></td>
+<td><p>MSSP, NAWS, NEW_ENVIRON, SGA,</p></td>
+<td><p>EternityMUD</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/2f782a9a82b7827e.html#fp-2f782a9a82b7827e"><span class="std std-ref">2f782a9a82b7…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>CHARSET, ECHO, GMCP, MCCP2, MS</p></td>
+<td><p>GMCP, MCCP2, MSSP</p></td>
+<td><p>Federation 2 Community Edition</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/943bb0af81ec8835.html#fp-943bb0af81ec8835"><span class="std std-ref">943bb0af81ec…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>CHARSET, ECHO, GMCP, MCCP2, MS</p></td>
+<td><p>GMCP, MCCP2, MSP, MSSP, NAWS,</p></td>
+<td><p>Final Heaven</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/3d2e2a5b2e3679ac.html#fp-3d2e2a5b2e3679ac"><span class="std std-ref">3d2e2a5b2e36…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>BINARY, MCCP2, MXP, STATUS</p></td>
+<td><p>LINEMODE, NAWS, NEW_ENVIRON, T</p></td>
+<td><p>finalfrontier.mud.de</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/b6322f15b1373772.html#fp-b6322f15b1373772"><span class="std std-ref">b6322f15b137…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>AARDWOLF, ATCP, GMCP, MCCP2, M</p></td>
+<td><p>AARDWOLF, ATCP, GMCP, MCCP2, M</p></td>
+<td><p>game.labmud.com</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/ba271196d35f2914.html#fp-ba271196d35f2914"><span class="std std-ref">ba271196d35f…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>ECHO, LINEMODE</p></td>
+<td><p>games.world.co.uk</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/d0fceb4ff620e900.html#fp-d0fceb4ff620e900"><span class="std std-ref">d0fceb4ff620…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>ECHO, EOR, SGA</p></td>
+<td><p>LINEMODE, NAWS, NEW_ENVIRON, S</p></td>
+<td><p>gathering.org.uk</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/da3cad15322d1eaa.html#fp-da3cad15322d1eaa"><span class="std std-ref">da3cad15322d…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>MCCP2, MSDP, MSP, MSSP, ZMP</p></td>
+<td><p>ATCP, CHARSET, MXP, NAWS, TTYP</p></td>
+<td><p>God Wars II</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/c5f425c36a52e5f9.html#fp-c5f425c36a52e5f9"><span class="std std-ref">c5f425c36a52…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>LFLOW, NAWS, TTYPE</p></td>
+<td><p>groundzero2.duckdns.org</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/e98d484ec1b85530.html#fp-e98d484ec1b85530"><span class="std std-ref">e98d484ec1b8…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>BINARY, ECHO, SGA</p></td>
+<td><p>none</p></td>
+<td><p>gt.gamingmuseum.com</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/21391570273c5f22.html#fp-21391570273c5f22"><span class="std std-ref">21391570273c…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>MCCP2, MSDP, MSP, MSSP, MXP</p></td>
+<td><p>ATCP, CHARSET, MXP, NAWS, TTYP</p></td>
+<td><p>Gundam Wing Universe</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/79f0ae44caaf78eb.html#fp-79f0ae44caaf78eb"><span class="std std-ref">79f0ae44caaf…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>MCCP2</p></td>
+<td><p>NAWS, TTYPE</p></td>
+<td><p>home.starmud.com</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/b0dafb07601788b8.html#fp-b0dafb07601788b8"><span class="std std-ref">b0dafb076017…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>ECHO, SGA</p></td>
+<td><p>LINEMODE, NAWS, TTYPE</p></td>
+<td><p>hot-mess.net</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/dcf9731e879a26cc.html#fp-dcf9731e879a26cc"><span class="std std-ref">dcf9731e879a…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>MCCP2, MSP, MSSP, MXP</p></td>
+<td><p>NAWS, TTYPE</p></td>
+<td><p>Iberia</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/f83392020f31b4d5.html#fp-f83392020f31b4d5"><span class="std std-ref">f83392020f31…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>MSP, MSSP, MXP</p></td>
+<td><p>NAWS, TTYPE</p></td>
+<td><p>Iberia</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/c1c664b0ebf292c3.html#fp-c1c664b0ebf292c3"><span class="std std-ref">c1c664b0ebf2…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>GMCP</p></td>
+<td><p>NAWS</p></td>
+<td><p>infinitymud.com</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/d9ddecf161738886.html#fp-d9ddecf161738886"><span class="std std-ref">d9ddecf16173…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>BINARY, EOR, GMCP, SGA</p></td>
+<td><p>BINARY, LINEMODE, NAWS, TTYPE</p></td>
+<td><p>isharmud.com</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/b0db017d6ab1358d.html#fp-b0db017d6ab1358d"><span class="std std-ref">b0db017d6ab1…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>MCCP2, MXP</p></td>
+<td><p>NAWS, TTYPE</p></td>
+<td><p>islandsofmyth.org</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/6fe5b6aa428a4c73.html#fp-6fe5b6aa428a4c73"><span class="std std-ref">6fe5b6aa428a…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>CHARSET, EOR, GMCP, MCCP2</p></td>
+<td><p>none</p></td>
+<td><p>killer-mud.pl</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/76b30aaf62dae0f2.html#fp-76b30aaf62dae0f2"><span class="std std-ref">76b30aaf62da…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>BINARY, NAWS, TTYPE</p></td>
+<td><p>lac.pl</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/8ab96246e47beb9b.html#fp-8ab96246e47beb9b"><span class="std std-ref">8ab96246e47b…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>GMCP, MCCP2, MSSP, MXP, SGA</p></td>
+<td><p>NAWS, TTYPE</p></td>
+<td><p>LegendMUD</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/1c6eb0f278e220c1.html#fp-1c6eb0f278e220c1"><span class="std std-ref">1c6eb0f278e2…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>ECHO, GMCP, MSDP, MSP, MSSP, M</p></td>
+<td><p>ATCP, CHARSET, MXP, NAWS, NEW_</p></td>
+<td><p>Legends of the Jedi</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/06a1515870d57ad0.html#fp-06a1515870d57ad0"><span class="std std-ref">06a1515870d5…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>ECHO, SGA</p></td>
+<td><p>BINARY, NAWS, SGA, TTYPE</p></td>
+<td><p>mapscii.me</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/89264c14f9c36dd7.html#fp-89264c14f9c36dd7"><span class="std std-ref">89264c14f9c3…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>EOR, GMCP, MCCP2, MSP, MSSP, M</p></td>
+<td><p>CHARSET, NAWS, NEW_ENVIRON</p></td>
+<td><p>Materia Magica</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/2a531c54d1ac43b0.html#fp-2a531c54d1ac43b0"><span class="std std-ref">2a531c54d1ac…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>MCCP2</p></td>
+<td><p>NAWS</p></td>
+<td><p>mirrorsmud.net</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/0ba1543e030d2820.html#fp-0ba1543e030d2820"><span class="std std-ref">0ba1543e030d…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>ECHO, GMCP, MCCP2, SGA</p></td>
+<td><p>none</p></td>
+<td><p>mud.barsawia.pl</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/b96f4e1218fa6e51.html#fp-b96f4e1218fa6e51"><span class="std std-ref">b96f4e1218fa…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>CHARSET, GMCP, MCCP2, MSP, MSS</p></td>
+<td><p>MXP, NAWS, TTYPE</p></td>
+<td><p>mud.clessidra.it</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/68cdc93196d4656f.html#fp-68cdc93196d4656f"><span class="std std-ref">68cdc93196d4…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>BINARY</p></td>
+<td><p>mud.df2.ru</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/a3a335b5fa845656.html#fp-a3a335b5fa845656"><span class="std std-ref">a3a335b5fa84…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>MSP, MXP</p></td>
+<td><p>none</p></td>
+<td><p>mud.infinityforgotten.com</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/8eab6a08515ce539.html#fp-8eab6a08515ce539"><span class="std std-ref">8eab6a08515c…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>EOR, GMCP, MCCP2</p></td>
+<td><p>TTYPE</p></td>
+<td><p>mud.kiev.ua</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/f4c85f62dd8094a6.html#fp-f4c85f62dd8094a6"><span class="std std-ref">f4c85f62dd80…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>EOR, MCCP2, MSP, MXP</p></td>
+<td><p>NAWS, TTYPE</p></td>
+<td><p>mud.killerpcs.com</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/03a54ca7e5b435e4.html#fp-03a54ca7e5b435e4"><span class="std std-ref">03a54ca7e5b4…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>ECHO, SGA</p></td>
+<td><p>LINEMODE</p></td>
+<td><p>mud.niflheim.one</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/38a46d5f2c21dc51.html#fp-38a46d5f2c21dc51"><span class="std std-ref">38a46d5f2c21…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>MSP, MXP</p></td>
+<td><p>MSP, MXP, TTYPE</p></td>
+<td><p>mud.temporasanguinis.it</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/6d7c5d34a251adca.html#fp-6d7c5d34a251adca"><span class="std std-ref">6d7c5d34a251…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>BINARY, ECHO, GMCP, MSDP, MSP,</p></td>
+<td><p>TTYPE</p></td>
+<td><p>mud.tgchan.org</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/ecef59cd57a87af8.html#fp-ecef59cd57a87af8"><span class="std std-ref">ecef59cd57a8…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>BINARY, ECHO, MSP, MXP</p></td>
+<td><p>none</p></td>
+<td><p>mud.tgchan.org</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/441585475f20910d.html#fp-441585475f20910d"><span class="std std-ref">441585475f20…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>CHARSET, NAWS, NEW_ENVIRON, TT</p></td>
+<td><p>MUME - Multi-Users in Middle-earth</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/463fbeb8c116827d.html#fp-463fbeb8c116827d"><span class="std std-ref">463fbeb8c116…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>CHARSET, GMCP, MCCP2, MSDP, MS</p></td>
+<td><p>NAWS, NEW_ENVIRON</p></td>
+<td><p>Northern Crossroads</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/0de399c829a83ae7.html#fp-0de399c829a83ae7"><span class="std std-ref">0de399c829a8…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>CHARSET, ECHO, GMCP, MCCP2, MS</p></td>
+<td><p>GMCP, MCCP2, MSSP, NAWS, NEW_E</p></td>
+<td><p>Nuke</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/67bffa9d5cf57f36.html#fp-67bffa9d5cf57f36"><span class="std std-ref">67bffa9d5cf5…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>MSSP, ZMP</p></td>
+<td><p>GMCP, MXP, NAWS, NEW_ENVIRON,</p></td>
+<td><p>Ouaibe’s fantastic MUD!</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/df43103eeca32b2b.html#fp-df43103eeca32b2b"><span class="std std-ref">df43103eeca3…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>CHARSET, GMCP, MCCP2, MSP, MSS</p></td>
+<td><p>GMCP, MCCP2, MSP, MSSP, NAWS,</p></td>
+<td><p>pkuxkx</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/a8844513154eac39.html#fp-a8844513154eac39"><span class="std std-ref">a8844513154e…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>CHARSET, MCCP2</p></td>
+<td><p>TTYPE</p></td>
+<td><p>play.cosrintwo.com</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/831d5c58292b5515.html#fp-831d5c58292b5515"><span class="std std-ref">831d5c58292b…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>CHARSET, MCCP2</p></td>
+<td><p>NAWS, TTYPE</p></td>
+<td><p>play.legendsofterris.com</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/1e282ff04cdfae24.html#fp-1e282ff04cdfae24"><span class="std std-ref">1e282ff04cdf…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>CHARSET, GMCP, MSSP</p></td>
+<td><p>ECHO, NAWS, TTYPE</p></td>
+<td><p>Procedural Realms</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/2239b9eed4b7a8a6.html#fp-2239b9eed4b7a8a6"><span class="std std-ref">2239b9eed4b7…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>EOR, MCCP2, MSP, MXP</p></td>
+<td><p>MCCP2, MSP, MXP</p></td>
+<td><p>realmofmagic.org</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/153b021ec3ffd98f.html#fp-153b021ec3ffd98f"><span class="std std-ref">153b021ec3ff…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>ECHO, GMCP, MCCP2, MSSP, ZMP</p></td>
+<td><p>GMCP, MCCP2, MSSP, MXP, NAWS,</p></td>
+<td><p>Reinos de Leyenda</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/b4fabf139fa4776f.html#fp-b4fabf139fa4776f"><span class="std std-ref">b4fabf139fa4…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>EOR</p></td>
+<td><p>TTYPE</p></td>
+<td><p>resort.org</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/775ec7ca851838cc.html#fp-775ec7ca851838cc"><span class="std std-ref">775ec7ca8518…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>BINARY, ECHO, SGA, STATUS</p></td>
+<td><p>BINARY, ECHO, LFLOW, LINEMODE,</p></td>
+<td><p>sdf.org</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/b10eb695d87cae90.html#fp-b10eb695d87cae90"><span class="std std-ref">b10eb695d87c…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>BINARY, ECHO, GMCP, MSDP, MSP,</p></td>
+<td><p>NEW_ENVIRON, TTYPE</p></td>
+<td><p>Secret of Life</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/ff5457227913b268.html#fp-ff5457227913b268"><span class="std std-ref">ff5457227913…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>AARDWOLF, CHARSET, ECHO, EOR,</p></td>
+<td><p>LINEMODE, NAWS, NEW_ENVIRON, S</p></td>
+<td><p>Steam Arcana</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/0d732f3f1398043a.html#fp-0d732f3f1398043a"><span class="std std-ref">0d732f3f1398…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>GMCP, MSP, MSSP, NAWS, NEW_ENV</p></td>
+<td><p>SWmud</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/c68a8529eca31d99.html#fp-c68a8529eca31d99"><span class="std std-ref">c68a8529eca3…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>CHARSET, EOR, MSSP</p></td>
+<td><p>CHARSET, LINEMODE, NAWS, NEW_E</p></td>
+<td><p>Tamedhon</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/c13b83cf079cd741.html#fp-c13b83cf079cd741"><span class="std std-ref">c13b83cf079c…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>CHARSET, EOR, MCCP2, MSSP</p></td>
+<td><p>CHARSET, LINEMODE, NAWS, NEW_E</p></td>
+<td><p>Tamedhon</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/bd1043c91c764f8e.html#fp-bd1043c91c764f8e"><span class="std std-ref">bd1043c91c76…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>MCCP2, MSDP, MSSP, NEW_ENVIRON</p></td>
+<td><p>TempusMUD</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/98098087abc15df6.html#fp-98098087abc15df6"><span class="std std-ref">98098087abc1…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>MSDP, MSSP, NEW_ENVIRON</p></td>
+<td><p>TempusMUD</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/be71496ed73617a5.html#fp-be71496ed73617a5"><span class="std std-ref">be71496ed736…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>MSSP, MXP</p></td>
+<td><p>none</p></td>
+<td><p>The Inquisition - Legacy</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/0f9686f5bb53aeb1.html#fp-0f9686f5bb53aeb1"><span class="std std-ref">0f9686f5bb53…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>EOR, MCCP2, MSDP, MSP, MSSP, M</p></td>
+<td><p>NAWS, TTYPE</p></td>
+<td><p>The Realms of Hell</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/374a50700cdaea8c.html#fp-374a50700cdaea8c"><span class="std std-ref">374a50700cda…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>EOR, SGA</p></td>
+<td><p>LINEMODE, NAWS, TTYPE</p></td>
+<td><p>thechattingzone.uk</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/5300f7261302804b.html#fp-5300f7261302804b"><span class="std std-ref">5300f7261302…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>NAWS, SGA, TTYPE</p></td>
+<td><p>toox.co.kr</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/f0207dc38da06afe.html#fp-f0207dc38da06afe"><span class="std std-ref">f0207dc38da0…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>MCCP2, MXP</p></td>
+<td><p>STATUS</p></td>
+<td><p>truefriends.org.uk</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/02a316d6ab700852.html#fp-02a316d6ab700852"><span class="std std-ref">02a316d6ab70…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>MXP</p></td>
+<td><p>Tsunami</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/57742471bfbcbd02.html#fp-57742471bfbcbd02"><span class="std std-ref">57742471bfbc…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>EOR</p></td>
+<td><p>AARDWOLF, ATCP, GMCP, LINEMODE</p></td>
+<td><p>tubmud.de</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/4f0ed457e2a53e75.html#fp-4f0ed457e2a53e75"><span class="std std-ref">4f0ed457e2a5…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>AARDWOLF, MXP, ZMP</p></td>
+<td><p>AARDWOLF, MXP, ZMP</p></td>
+<td><p>vanciamud.fr</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/f44e1953e55cd589.html#fp-f44e1953e55cd589"><span class="std std-ref">f44e1953e55c…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>GMCP, MCCP2, MCCP3, MSDP, MSP,</p></td>
+<td><p>ATCP, CHARSET, MXP, NAWS, TTYP</p></td>
+<td><p>VitaliaMUD Reborn</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/2fec7cefd509f7fb.html#fp-2fec7cefd509f7fb"><span class="std std-ref">2fec7cefd509…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>CHARSET, GMCP, MSDP, MSSP</p></td>
+<td><p>TTYPE</p></td>
+<td><p>Void of Reality</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/13b7a81116609153.html#fp-13b7a81116609153"><span class="std std-ref">13b7a8111660…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>EOR, GMCP</p></td>
+<td><p>none</p></td>
+<td><p>wildsau.holy-mission.org</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/6006bc87712f9c64.html#fp-6006bc87712f9c64"><span class="std std-ref">6006bc87712f…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>none</p></td>
+<td><p>ECHO, NAWS</p></td>
+<td><p>wocmud.org</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/e40d919d6a5255ab.html#fp-e40d919d6a5255ab"><span class="std std-ref">e40d919d6a52…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>GMCP, MSP, MSSP</p></td>
+<td><p>GMCP, NAWS</p></td>
+<td><p>World of Darkness - Azmodan.net</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/f6a5496e2526e8ab.html#fp-f6a5496e2526e8ab"><span class="std std-ref">f6a5496e2526…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>MCCP2, SGA</p></td>
+<td><p>MCCP2, NAWS</p></td>
+<td><p>www.derpymud.com</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/a2d0e1c52e24e175.html#fp-a2d0e1c52e24e175"><span class="std std-ref">a2d0e1c52e24…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>GMCP, MSSP</p></td>
+<td><p>NAWS</p></td>
+<td><p>Zebedee</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/3ffe8a18e400eded.html#fp-3ffe8a18e400eded"><span class="std std-ref">3ffe8a18e400…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>MCCP2, MSSP, ZMP</p></td>
+<td><p>MXP, NAWS, NEW_ENVIRON, TTYPE</p></td>
+<td><p>武林·潜龙勿用</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="server_detail/f15a9f497d5194ab.html#fp-f15a9f497d5194ab"><span class="std std-ref">f15a9f497d51…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>GMCP, MCCP2, MSSP, ZMP</p></td>
+<td><p>GMCP, LINEMODE, MCCP2, MSSP, M</p></td>
+<td><p>风云2018</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="server_detail/11183e4bf23a2830.html#fp-11183e4bf23a2830"><span class="std std-ref">11183e4bf23a…</span></a></p></td>
+<td><p>1</p></td>
+<td><p>MCCP2, MSSP, ZMP</p></td>
+<td><p>GMCP, MXP, NAWS, NEW_ENVIRON,</p></td>
+<td><p>风云天下</p></td>
+</tr>
+</tbody>
+</table>
+<div class="toctree-wrapper compound">
+</div>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="encodings.html" class="btn btn-neutral float-left" title="Encodings" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="server_detail/00a44c7e9506d3ae.html" class="btn btn-neutral float-right" title="00a44c7e9506d3ae" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
